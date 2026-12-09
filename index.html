@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ps" dir="rtl">
 <head>
@@ -79,7 +80,7 @@
       border-color: var(--blue);
     }
 
-
+   
 .hero {
   background: linear-gradient(125deg, #073F60, #0A6591);
   color: white;
@@ -267,18 +268,10 @@
       font-size: 14px;
     }
 
-    .radio-card {
    
 .radio-card {
   background: linear-gradient(135deg, #073F60, #0A6591);
   color: #FFFFFF;
-  border: 2px solid #F58634;
-  border-radius: 20px;
-  padding: 32px 28px;
-  margin-top: 22px;
-  box-shadow: 0 12px 30px rgba(7,63,96,.18);
-  position: relative;
-  overflow: hidden;
   border: 1px solid rgba(245,134,52,.7);
   border-radius: 22px;
   padding: 30px;
@@ -288,11 +281,7 @@
 
 .radio-card h3 {
   color: #FFFFFF;
-  margin: 0 0 20px;
   font-size: 27px;
-  line-height: 1.6;
-  padding-bottom: 13px;
-  border-bottom: 2px solid #F58634;
   margin: 0 0 15px;
   line-height: 1.7;
 }
@@ -310,27 +299,18 @@
 
 .radio-card p {
   color: #F3F7FA;
-  font-size: 17px;
   font-size: 16px;
   line-height: 2.1;
-  margin: 0 0 18px;
   margin: 0 0 16px;
 }
 
 .radio-name {
   display: inline-block;
-  background: #F58634;
-  color: #073F60;
-  border-radius: 30px;
-  font-size: 21px;
   color: #FFFFFF;
   background: rgba(255,255,255,.10);
   border-bottom: 3px solid #F58634;
   font-size: 20px;
   font-weight: bold;
-  padding: 9px 25px;
-  margin-top: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,.15);
   padding: 8px 17px;
   margin-top: 15px;
   border-radius: 7px;
@@ -392,7 +372,6 @@
   border-color: #F58634;
 }
 
-@media (max-width: 650px) {
 .radio-focus-item:nth-child(6) {
   background: #E5F1F7;
   color: #073F60;
@@ -434,8 +413,6 @@
 
 @media (max-width: 500px) {
   .radio-card {
-    padding: 21px 16px;
-    border-radius: 15px;
     padding: 20px 14px;
     border-radius: 16px;
   }
@@ -444,14 +421,10 @@
     font-size: 22px;
   }
 
-  .radio-card p {
-    font-size: 15px;
   .radio-slogan {
     font-size: 16px;
   }
 
-  .radio-name {
-    font-size: 18px;
   .radio-focus-grid {
     grid-template-columns: 1fr;
     gap: 11px;
@@ -463,27 +436,153 @@
   }
 }
 
-@@ -469,31 +578,70 @@
+    footer {
+      background: #073F60;
+      color: white;
+      text-align: center;
+      padding: 28px 18px;
+    }
+
+    footer .footer-brand {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    footer .orange { color: var(--orange); }
+
+    footer p {
+      margin: 5px;
+      color: #dceaf1;
+      font-size: 14px;
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 600px) {
+      .nav { padding: 12px 14px; }
+      .brand { font-size: 17px; }
+      .language button { padding: 7px 9px; font-size: 12px; }
+      .hero { padding: 55px 17px; }
+      main { padding: 12px 18px 45px; }
+      section { padding: 27px 0; }
+      section h2 { font-size: 22px; }
+      section p { font-size: 15px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-line"></div>
+
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#">ABDUL KHALIS <span>SAFI</span></a>
+      <div class="language" aria-label="Select language">
+        <button class="active" data-lang="ps">پښتو</button>
+        <button data-lang="fa">دری</button>
+        <button data-lang="en">English</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PASHTO -->
+  <div id="ps" class="language-content">
+    <div class="hero">
+      <div class="hero-content">
+        <img class="portrait"
+src="studio_portrait_of_the_same_man_from_the_provided.png"
+alt="Abdul Khalis Safi">
+        <h1>عبدالخالص صافي</h1>
+        <p class="subtitle">
+          د ارزښت راډیو بنسټ‌اېښودونکی او رئیس |
+          ژورنالیست | لیکوال | ټولنیز فعال | د رسنیو مسلکي فعال
+        </p>
+        <div class="quote">
+          رسنۍ د پوهاوي، مثبت بدلون او د ټولنې د غږ د پیاوړتیا یوه مهمه وسیله ده.
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section>
+        <h2>لنډه پېژندنه</h2>
+        <p>
+          عبدالخالص صافي افغان ژورنالیست، لیکوال، ټولنیز فعال او د رسنیو
+          مسلکي فعال دی، چې د ژورنالیزم، رسنیز مدیریت، عامه پوهاوي او
+          ټولنیز مشارکت په برخو کې مسلکي تجربه لري. نوموړی د ارزښت راډیو
+          بنسټ‌اېښودونکی او رئیس دی.
+        </p>
+        <p>
+          د هغه مسلکي فعالیتونه د معلوماتو خپرولو، د خلکو د پوهاوي لوړولو،
+          د ټولنیزو موضوعاتو د انعکاس او د خپلواکو رسنیو د پیاوړتیا پر
+          ارزښت ولاړ دي.
+        </p>
+      </section>
 
       <section>
+        <h2>لومړنی ژوند او زده‌کړې</h2>
+        <p>
+          عبدالخالص صافي د افغانستان د لغمان ولایت د علیشنګ ولسوالۍ
+          په صبرآباد کلي کې زېږېدلی دی. د ژوند ډېره برخه یې د ننګرهار
+          ولایت په جلال‌آباد ښار کې تېره کړې ده.
+        </p>
+        <p>
+          نوموړي خپلې لومړنۍ او منځنۍ زده‌کړې د عبدالرحمن پژواک
+          په لېسه کې بشپړې کړې او وروسته یې د ننګرهار پوهنتون
+          د اقتصاد پوهنځي زده‌کړې ترسره کړې.
+        </p>
+      </section>
 
-<h3>ارزښت راډیو | Arzakht Radio</h3>
+      <section>
+        <h2>ژورنالېستي او مسلکي تجربه</h2>
+        <p>
+          صافي په ۲۰۱۰ کال کې د رسنیو په برخه کې خپل مسلکي فعالیت پیل کړ.
+          له هغه وخت راهیسې یې د افغانستان له بېلابېلو رسنیو سره په
+          مسلکي، اجرایي او مدیریتي برخو کې کار کړی دی.
+        </p>
+        <p>
+          د هغه تجربه د رسنیزو پروګرامونو په طرحه او همغږۍ، د عامه
+          پوهاوي فعالیتونو، د ټولنیزو کمپاینونو په تنظیم او د
+          پروژو په همغږۍ او پلي کولو کې رانغاړي.
+        </p>
+      </section>
 
-<div class="radio-slogan">د ارزښتونو پالونکې</div>
+      <section>
+        <h2>لیکوالي او فکري لیدلوری</h2>
+        <p>
+          عبدالخالص صافي د لیکوال په توګه د بېلابېلو ټولنیزو،
+          فرهنګي، ښوونیزو، روغتیايي او رسنیزو موضوعاتو په اړه
+          ګڼې مقالې او لیکنې کړې دي.
+        </p>
+        <p>
+          د هغه لیکنیز فعالیت د معلوماتو شریکولو، د عامه پوهاوي
+          پیاوړتیا او د ټولنې د مهمو موضوعاتو د انعکاس پر
+          ارزښت راڅرخي.
+        </p>
+      </section>
+
+      <section>
+        <h2>ټولنیز فعالیتونه او عامه پوهاوی</h2>
+        <p>
+          د ټولنیز فعال په توګه نوموړی د عامه پوهاوي، معلوماتو ته
+          د لاسرسي، روغتیا، زده‌کړو، ښځو او کورنیو د پوهاوي،
+          فرهنګي ارزښتونو او ټولنیز پرمختګ موضوعاتو ته پاملرنه کوي.
+        </p>
+        <p>
+          د هغه فعالیتونه د رسنیو له لارې د ټولنې د اړتیاوو
+          انعکاس او د مثبتو ټولنیزو بدلونونو د ملاتړ پر
+          موخه متمرکز دي.
+        </p>
+      </section>
+
+      <section>
+       
+
 <div class="radio-card">
 
-<p>
-  عبدالخالص صافي په ۲۰۱۸ کال کې ارزښت راډیو بنسټ‌اېښودله
-  او د دې رسنۍ د رئیس په توګه یې مشري پر غاړه لري.
-</p>
   <h3>ارزښت راډیو | Arzakht Radio</h3>
 
-<p>
-  ارزښت راډیو د عامه پوهاوي، روغتیا، زده‌کړو، ښځو او
-  کورنیو د پوهاوي، فرهنګي ارزښتونو او ټولنیز پرمختګ
-  په برخو کې فعالیت کوي. د ښځو د پوهاوي، زده‌کړو،
-  روغتیا او غږ پیاوړتیا ته ځانګړې پاملرنه لري.
-</p>
   <div class="radio-slogan">د ارزښتونو پالونکې</div>
 
   <p>
@@ -540,36 +639,153 @@
 
   <div class="radio-name">ارزښت راډیو | د ارزښتونو پالونکې</div>
 
-<div class="radio-focus-grid">
-  <div class="radio-focus-item">📚<br>زده‌کړې او تعلیم</div>
-  <div class="radio-focus-item">❤️<br>روغتیا او پوهاوی</div>
-  <div class="radio-focus-item">👨‍👩‍👧<br>ښځې او کورنۍ</div>
-  <div class="radio-focus-item">⚖️<br>د ښځو حقونه</div>
-  <div class="radio-focus-item">🎙️<br>د ښځو غږ</div>
-  <div class="radio-focus-item">🌱<br>ټولنیز پرمختګ</div>
 </div>
 
 
       </section>
 
       <section>
-@@ -638,19 +786,69 @@
+        <h2>نړیواله همکاري او د پروژو تجربه</h2>
+        <p>
+          نوموړي له بېلابېلو نړیوالو بنسټونو او ادارو سره د
+          همکارۍ تجربه لري او د پروژو په همغږۍ، مدیریت او
+          پلي کولو کې یې ونډه اخیستې ده.
+        </p>
+        <p>
+          دغه تجربه د رسنیو، عامه پوهاوي او ټولنیزو فعالیتونو
+          په برخو کې د مسلکي اړیکو او ګډ کار پر اهمیت ولاړه ده.
+        </p>
+      </section>
+
+      <section>
+        <h2>مسلکي برخې او علاقې</h2>
+        <p>د نوموړي د مسلکي علاقې او فعالیت مهمې برخې عبارت دي له:</p>
+        <div class="interests">
+          <span class="tag">ژورنالېزم</span>
+          <span class="tag">رسنیز مدیریت</span>
+          <span class="tag">لیکوالي</span>
+          <span class="tag">خپلواکې رسنۍ</span>
+          <span class="tag">د بیان ازادي</span>
+          <span class="tag">عامه پوهاوی</span>
+          <span class="tag">ټولنیز مشارکت</span>
+          <span class="tag">د پروژو همغږي</span>
+          <span class="tag">ښوونه او روزنه</span>
+          <span class="tag">روغتیا</span>
+          <span class="tag">فرهنګ</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>لیدلوری او مسلکي ارزښتونه</h2>
+        <div class="highlight">
+          <p>
+            د عبدالخالص صافي مسلکي لیدلوری د باکیفیته ژورنالېزم،
+            خپلواکو رسنیو، د معلوماتو د لاسرسي، عامه پوهاوي او
+            د ټولنې د مثبت پرمختګ پر ملاتړ ولاړ دی.
+          </p>
+          <p>
+            هغه رسنۍ د ټولنې د غږ، د معلوماتو د شریکولو او
+            د خلکو د پوهاوي د پیاوړتیا یوه مهمه وسیله ګڼي.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- DARI -->
+  <div id="fa" class="language-content hidden">
+    <div class="hero">
+      <div class="hero-content">
+        <img class="portrait"
+src="studio_portrait_of_the_same_man_from_the_provided.png"
+alt="Abdul Khalis Safi">
+        <h1>عبدالخالص صافی</h1>
+        <p class="subtitle">
+          بنیان‌گذار و رئیس رادیو ارزښت |
+          ژورنالیست | نویسنده | فعال اجتماعی | فعال حرفه‌ای رسانه‌ای
+        </p>
+        <div class="quote">
+          رسانه‌ها ابزار مهمی برای آگاهی‌دهی، تغییر مثبت و تقویت صدای جامعه هستند.
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section>
+        <h2>معرفی کوتاه</h2>
+        <p>
+          عبدالخالص صافی ژورنالیست، نویسنده، فعال اجتماعی و
+          فعال حرفه‌ای رسانه‌ای افغان است که در عرصه‌های
+          ژورنالیزم، مدیریت رسانه، آگاهی‌دهی عامه و مشارکت
+          اجتماعی تجربه حرفه‌ای دارد. او بنیان‌گذار و رئیس
+          رادیو ارزښت است.
+        </p>
+        <p>
+          فعالیت‌های حرفه‌ای او بر نشر اطلاعات، ارتقای آگاهی مردم،
+          بازتاب موضوعات اجتماعی و حمایت از رسانه‌های مستقل
+          متمرکز است.
+        </p>
+      </section>
+
+      <section>
+        <h2>زندگی اولیه و تحصیلات</h2>
+        <p>
+          عبدالخالص صافی در قریه صبرآباد، ولسوالی علیشنگ،
+          ولایت لغمان افغانستان به دنیا آمده است.
+          بخش عمده زندگی خود را در شهر جلال‌آباد،
+          ولایت ننگرهار سپری کرده است.
+        </p>
+        <p>
+          او تحصیلات مکتب را در لیسه عبدالرحمن پژواک به پایان
+          رسانده و سپس در پوهنځی اقتصاد پوهنتون ننگرهار
+          به تحصیلات عالی پرداخته است.
+        </p>
+      </section>
+
+      <section>
+        <h2>تجربه ژورنالیستی و حرفه‌ای</h2>
+        <p>
+          صافی فعالیت حرفه‌ای خود را در عرصه رسانه‌ها در سال
+          ۲۰۱۰ آغاز کرد. از آن زمان تاکنون با رسانه‌های مختلف
+          افغانستان در بخش‌های مسلکی، اجرایی و مدیریتی همکاری
+          داشته است.
+        </p>
+        <p>
+          تجربه او شامل طرح و هماهنگی برنامه‌های رسانه‌ای،
+          فعالیت‌های آگاهی‌دهی عامه، تنظیم کمپاین‌های اجتماعی
+          و هماهنگی و تطبیق پروژه‌ها می‌شود.
+        </p>
+      </section>
+
+      <section>
+        <h2>نویسندگی و دیدگاه فکری</h2>
+        <p>
+          عبدالخالص صافی به عنوان نویسنده، مقالات و نوشته‌های
+          متعددی درباره موضوعات گوناگون اجتماعی، فرهنگی،
+          آموزشی، صحی و رسانه‌ای نوشته است.
+        </p>
+        <p>
+          فعالیت‌های نوشتاری او بر شریک‌سازی معلومات،
+          تقویت آگاهی عامه و بازتاب موضوعات مهم جامعه
+          تمرکز دارد.
+        </p>
+      </section>
+
+      <section>
+        <h2>فعالیت‌های اجتماعی و آگاهی‌دهی عامه</h2>
+        <p>
+          او به عنوان فعال اجتماعی به موضوعات آگاهی‌دهی عامه،
+          دسترسی به اطلاعات، صحت، آموزش، آگاهی زنان و خانواده‌ها،
+          ارزش‌های فرهنگی و توسعه اجتماعی توجه دارد.
+        </p>
+        <p>
+          فعالیت‌های او با هدف بازتاب نیازهای جامعه از طریق
+          رسانه‌ها و حمایت از تغییرات مثبت اجتماعی انجام می‌شود.
+        </p>
+      </section>
 
       <section>
         <h2>بنیان‌گذاری رادیو ارزښت</h2>
-        <div class="radio-card">
-          <h3>رادیو ارزښت | Arzakht Radio</h3>
-          <p>
-            عبدالخالص صافی در سال ۲۰۱۸ رادیو ارزښت را بنیان‌گذاری
-            کرد و رهبری این رسانه را به عنوان رئیس بر عهده دارد.
-          </p>
-          <p>
-            رادیو ارزښت در بخش‌های آگاهی‌دهی عامه، صحت،
-            آموزش، آگاهی زنان و خانواده‌ها، ارزش‌های فرهنگی،
-            توسعه اجتماعی و معلومات عامه فعالیت می‌کند.
-          </p>
-          <div class="radio-name">رادیو ارزښت</div>
-        </div>
         
 <div class="radio-card">
 
@@ -636,24 +852,147 @@
       </section>
 
       <section>
-@@ -795,113 +993,159 @@
+        <h2>همکاری‌های بین‌المللی و تجربه پروژه‌ها</h2>
+        <p>
+          او تجربه همکاری با نهادها و سازمان‌های مختلف بین‌المللی
+          را دارد و در هماهنگی، مدیریت و تطبیق پروژه‌ها
+          سهم گرفته است.
+        </p>
+        <p>
+          این تجربه بر اهمیت روابط مسلکی و همکاری مشترک
+          در عرصه رسانه‌ها، آگاهی‌دهی عامه و فعالیت‌های
+          اجتماعی استوار است.
+        </p>
+      </section>
+
+      <section>
+        <h2>حوزه‌های تخصصی و علاقه‌مندی‌ها</h2>
+        <p>مهم‌ترین حوزه‌های فعالیت و علاقه‌مندی او عبارت‌اند از:</p>
+        <div class="interests">
+          <span class="tag">ژورنالیزم</span>
+          <span class="tag">مدیریت رسانه</span>
+          <span class="tag">نویسندگی</span>
+          <span class="tag">رسانه‌های مستقل</span>
+          <span class="tag">آزادی بیان</span>
+          <span class="tag">آگاهی‌دهی عامه</span>
+          <span class="tag">مشارکت اجتماعی</span>
+          <span class="tag">هماهنگی پروژه‌ها</span>
+          <span class="tag">آموزش</span>
+          <span class="tag">صحت</span>
+          <span class="tag">فرهنگ</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>دیدگاه و ارزش‌های حرفه‌ای</h2>
+        <div class="highlight">
+          <p>
+            دیدگاه حرفه‌ای عبدالخالص صافی بر حمایت از ژورنالیزم
+            باکیفیت، رسانه‌های مستقل، دسترسی به اطلاعات،
+            آگاهی‌دهی عامه و توسعه مثبت جامعه استوار است.
+          </p>
+          <p>
+            او رسانه‌ها را وسیله‌ای مهم برای بازتاب صدای جامعه،
+            شریک‌سازی اطلاعات و تقویت آگاهی مردم می‌داند.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ENGLISH -->
+  <div id="en" class="language-content hidden" dir="ltr">
+    <div class="hero">
+      <div class="hero-content">
+        <img class="portrait"
+src="studio_portrait_of_the_same_man_from_the_provided.png"
+alt="Abdul Khalis Safi">
+        <h1>Abdul Khalis Safi</h1>
+        <p class="subtitle">
+          Founder and Director of Arzakht Radio |
+          Journalist | Writer | Social Activist | Media Professional
+        </p>
+        <div class="quote">
+          Media is an essential platform for awareness, positive change,
+          and amplifying the voice of communities.
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section>
+        <h2>About</h2>
+        <p>
+          Abdul Khalis Safi is an Afghan journalist, writer, social activist,
+          and media professional with experience in journalism, media
+          management, public awareness, and community engagement.
+          He is the founder and director of Arzakht Radio.
+        </p>
+        <p>
+          His professional work focuses on information sharing,
+          raising public awareness, reflecting social issues,
+          and supporting independent media.
+        </p>
+      </section>
+
+      <section>
+        <h2>Early Life and Education</h2>
+        <p>
+          Abdul Khalis Safi was born in Sabr Abad village,
+          Alishing District, Laghman Province, Afghanistan.
+          He spent much of his life in Jalalabad city, Nangarhar.
+        </p>
+        <p>
+          He completed his school education at Abdul Rahman Pazhwak
+          High School and later pursued studies at the Faculty
+          of Economics, Nangarhar University.
+        </p>
+      </section>
+
+      <section>
+        <h2>Journalism and Professional Experience</h2>
+        <p>
+          Safi began his professional journey in the media sector in 2010.
+          Since then, he has worked with various media organizations
+          across Afghanistan in professional, operational,
+          and managerial roles.
+        </p>
+        <p>
+          His experience includes media programme planning and
+          coordination, public awareness activities, social campaign
+          coordination, and project coordination and implementation.
+        </p>
+      </section>
+
+      <section>
+        <h2>Writing and Intellectual Perspective</h2>
+        <p>
+          As a writer, Abdul Khalis Safi has written numerous articles
+          and pieces covering a range of social, cultural, educational,
+          health, and media-related subjects.
+        </p>
+        <p>
+          His writing focuses on sharing information, strengthening
+          public awareness, and highlighting issues of importance
+          to society.
+        </p>
+      </section>
+
+      <section>
+        <h2>Social Engagement and Public Awareness</h2>
+        <p>
+          As a social activist, he is interested in public awareness,
+          access to information, health, education, women's and
+          family awareness, cultural values, and social development.
+        </p>
+        <p>
+          His work aims to reflect community needs through media
+          and support constructive social change.
+        </p>
+      </section>
 
       <section>
         <h2>Founding of Arzakht Radio</h2>
-        <div class="radio-card">
-          <h3>Arzakht Radio | ارزښت راډیو</h3>
-          <p>
-            In 2018, Abdul Khalis Safi founded Arzakht Radio
-            and assumed leadership of the media organization
-            as its Director.
-          </p>
-          <p>
-            Arzakht Radio works in public awareness, health,
-            education, women's and family awareness, cultural values,
-            social development, and public information.
-          </p>
-          <div class="radio-name">Arzakht Radio</div>
-        </div>
         
 <h3>Arzakht Radio | ارزښت راډیو</h3>
 
