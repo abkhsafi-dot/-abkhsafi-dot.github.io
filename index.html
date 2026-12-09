@@ -80,70 +80,135 @@
       border-color: var(--blue);
     }
 
-    .hero {
-      background: linear-gradient(130deg, #073F60, #0A6591);
-      color: white;
-      padding: 75px 22px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
 
-    .hero::after {
-      content: "";
-      position: absolute;
-      width: 250px;
-      height: 250px;
-      border: 35px solid rgba(255,255,255,.06);
-      border-radius: 50%;
-      top: -120px;
-      inset-inline-end: -70px;
-    }
+.hero {
+  background: linear-gradient(125deg, #073F60, #0A6591);
+  color: white;
+  padding: 50px 22px;
+  position: relative;
+  overflow: hidden;
+  text-align: start;
+}
 
-    .hero-content {
-      max-width: 850px;
-      margin: auto;
-      position: relative;
-      z-index: 1;
-    }
+.hero-content {
+  max-width: 1120px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+  grid-template-areas:
+    "portrait subtitle"
+    "portrait quote"
+    "portrait name";
+  gap: 20px 42px;
+  align-items: center;
+  direction: ltr;
+  position: relative;
+  z-index: 1;
+}
 
-    .portrait {
-      width: 126px;
-      height: 126px;
-      border-radius: 50%;
-      border: 4px solid rgba(255,255,255,.85);
-      background: #ffffff;
-      color: var(--blue);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 32px;
-      font-weight: 800;
-      margin: 0 auto 22px;
-      box-shadow: 0 8px 25px rgba(0,0,0,.2);
-    }
+.hero-content .portrait {
+  grid-area: portrait;
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 5px solid #F58634;
+  border-radius: 13px;
+  display: block;
+  margin: 0;
+  box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
 
-    .hero h1 {
-      font-size: clamp(29px, 5vw, 45px);
-      line-height: 1.4;
-      margin: 0 0 12px;
-    }
+.hero-content h1 {
+  grid-area: name;
+  font-size: clamp(32px, 3.5vw, 44px);
+  line-height: 1.4;
+  color: white;
+  margin: 0;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,.22);
+}
 
-    .hero .subtitle {
-      color: #f1f6f9;
-      font-size: 17px;
-      margin: 0 auto 20px;
-    }
+.hero-content .subtitle {
+  grid-area: subtitle;
+  font-size: 19px;
+  line-height: 2;
+  color: #FFFFFF;
+  padding: 14px 20px;
+  margin: 0;
+  background: rgba(255,255,255,.09);
+  border-inline-start: 4px solid #F58634;
+  border-radius: 10px;
+}
 
-    .hero .quote {
-      max-width: 680px;
-      margin: 22px auto 0;
-      padding: 14px 18px;
-      border-inline-start: 4px solid var(--orange);
-      background: rgba(255,255,255,.09);
-      border-radius: 5px;
-      font-size: 16px;
-    }
+.hero-content .quote {
+  grid-area: quote;
+  max-width: none;
+  margin: 0;
+  padding: 20px;
+  font-size: 18px;
+  line-height: 2;
+  color: #F5F8FA;
+  background: rgba(255,255,255,.07);
+  border: 1px solid rgba(255,255,255,.16);
+  border-inline-start: 4px solid #F58634;
+  border-radius: 12px;
+}
+
+#ps .hero-content h1,
+#ps .hero-content .subtitle,
+#ps .hero-content .quote,
+#fa .hero-content h1,
+#fa .hero-content .subtitle,
+#fa .hero-content .quote {
+  direction: rtl;
+  text-align: right;
+}
+
+#en .hero-content h1,
+#en .hero-content .subtitle,
+#en .hero-content .quote {
+  direction: ltr;
+  text-align: left;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    padding: 35px 17px;
+  }
+
+  .hero-content {
+    max-width: 540px;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "portrait"
+      "subtitle"
+      "quote"
+      "name";
+    gap: 17px;
+  }
+
+  .hero-content .portrait {
+    width: 190px;
+    height: 230px;
+    margin: auto;
+  }
+
+  .hero-content h1,
+  .hero-content .subtitle,
+  .hero-content .quote {
+    text-align: center !important;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-content .subtitle,
+  .hero-content .quote {
+    font-size: 15px;
+  }
+}
 
     main {
       max-width: 1000px;
@@ -210,14 +275,38 @@
       padding: 25px;
       margin-top: 15px;
     }
+  background: linear-gradient(135deg, #073F60, #0A6591);
+  color: #FFFFFF;
+  border: 2px solid #F58634;
+  border-radius: 20px;
+  padding: 32px 28px;
+  margin-top: 22px;
+  box-shadow: 0 12px 30px rgba(7,63,96,.18);
+  position: relative;
+  overflow: hidden;
+}
 
     .radio-card h3 {
       color: white;
       margin-top: 0;
       font-size: 23px;
     }
+.radio-card h3 {
+  color: #FFFFFF;
+  margin: 0 0 20px;
+  font-size: 27px;
+  line-height: 1.6;
+  padding-bottom: 13px;
+  border-bottom: 2px solid #F58634;
+}
 
     .radio-card p { color: #edf6fa; }
+.radio-card p {
+  color: #F3F7FA;
+  font-size: 17px;
+  line-height: 2.1;
+  margin: 0 0 18px;
+}
 
     .radio-name {
       display: inline-block;
@@ -227,143 +316,40 @@
       font-weight: bold;
       padding-bottom: 4px;
     }
+.radio-name {
+  display: inline-block;
+  background: #F58634;
+  color: #073F60;
+  border-radius: 30px;
+  font-size: 21px;
+  font-weight: bold;
+  padding: 9px 25px;
+  margin-top: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+@media (max-width: 650px) {
+  .radio-card {
+    padding: 21px 16px;
+    border-radius: 15px;
+  }
+
+  .radio-card h3 {
+    font-size: 22px;
+  }
+
+  .radio-card p {
+    font-size: 15px;
+  }
+
+  .radio-name {
+    font-size: 18px;
+  }
+}
 
     footer {
       background: #073F60;
-      color: white;
-      text-align: center;
-      padding: 28px 18px;
-    }
-
-    footer .footer-brand {
-      font-size: 20px;
-      font-weight: bold;
-      margin-bottom: 8px;
-    }
-
-    footer .orange { color: var(--orange); }
-
-    footer p {
-      margin: 5px;
-      color: #dceaf1;
-      font-size: 14px;
-    }
-
-    .hidden { display: none !important; }
-
-    @media (max-width: 600px) {
-      .nav { padding: 12px 14px; }
-      .brand { font-size: 17px; }
-      .language button { padding: 7px 9px; font-size: 12px; }
-      .hero { padding: 55px 17px; }
-      main { padding: 12px 18px 45px; }
-      section { padding: 27px 0; }
-      section h2 { font-size: 22px; }
-      section p { font-size: 15px; }
-    }
-  </style>
-</head>
-
-<body>
-  <div class="top-line"></div>
-
-  <header>
-    <nav class="nav">
-      <a class="brand" href="#">ABDUL KHALIS <span>SAFI</span></a>
-      <div class="language" aria-label="Select language">
-        <button class="active" data-lang="ps">پښتو</button>
-        <button data-lang="fa">دری</button>
-        <button data-lang="en">English</button>
-      </div>
-    </nav>
-  </header>
-
-  <!-- PASHTO -->
-  <div id="ps" class="language-content">
-    <div class="hero">
-      <div class="hero-content">
-        <div class="portrait">AKS</div>
-        <h1>عبدالخالص صافي</h1>
-        <p class="subtitle">
-          د ارزښت راډیو بنسټ‌اېښودونکی او رئیس |
-          ژورنالیست | لیکوال | ټولنیز فعال | د رسنیو مسلکي فعال
-        </p>
-        <div class="quote">
-          رسنۍ د پوهاوي، مثبت بدلون او د ټولنې د غږ د پیاوړتیا یوه مهمه وسیله ده.
-        </div>
-      </div>
-    </div>
-
-    <main>
-      <section>
-        <h2>لنډه پېژندنه</h2>
-        <p>
-          عبدالخالص صافي افغان ژورنالیست، لیکوال، ټولنیز فعال او د رسنیو
-          مسلکي فعال دی، چې د ژورنالیزم، رسنیز مدیریت، عامه پوهاوي او
-          ټولنیز مشارکت په برخو کې مسلکي تجربه لري. نوموړی د ارزښت راډیو
-          بنسټ‌اېښودونکی او رئیس دی.
-        </p>
-        <p>
-          د هغه مسلکي فعالیتونه د معلوماتو خپرولو، د خلکو د پوهاوي لوړولو،
-          د ټولنیزو موضوعاتو د انعکاس او د خپلواکو رسنیو د پیاوړتیا پر
-          ارزښت ولاړ دي.
-        </p>
-      </section>
-
-      <section>
-        <h2>لومړنی ژوند او زده‌کړې</h2>
-        <p>
-          عبدالخالص صافي د افغانستان د لغمان ولایت د علیشنګ ولسوالۍ
-          په صبرآباد کلي کې زېږېدلی دی. د ژوند ډېره برخه یې د ننګرهار
-          ولایت په جلال‌آباد ښار کې تېره کړې ده.
-        </p>
-        <p>
-          نوموړي خپلې لومړنۍ او منځنۍ زده‌کړې د عبدالرحمن پژواک
-          په لېسه کې بشپړې کړې او وروسته یې د ننګرهار پوهنتون
-          د اقتصاد پوهنځي زده‌کړې ترسره کړې.
-        </p>
-      </section>
-
-      <section>
-        <h2>ژورنالېستي او مسلکي تجربه</h2>
-        <p>
-          صافي په ۲۰۱۰ کال کې د رسنیو په برخه کې خپل مسلکي فعالیت پیل کړ.
-          له هغه وخت راهیسې یې د افغانستان له بېلابېلو رسنیو سره په
-          مسلکي، اجرایي او مدیریتي برخو کې کار کړی دی.
-        </p>
-        <p>
-          د هغه تجربه د رسنیزو پروګرامونو په طرحه او همغږۍ، د عامه
-          پوهاوي فعالیتونو، د ټولنیزو کمپاینونو په تنظیم او د
-          پروژو په همغږۍ او پلي کولو کې رانغاړي.
-        </p>
-      </section>
-
-      <section>
-        <h2>لیکوالي او فکري لیدلوری</h2>
-        <p>
-          عبدالخالص صافي د لیکوال په توګه د بېلابېلو ټولنیزو،
-          فرهنګي، ښوونیزو، روغتیايي او رسنیزو موضوعاتو په اړه
-          ګڼې مقالې او لیکنې کړې دي.
-        </p>
-        <p>
-          د هغه لیکنیز فعالیت د معلوماتو شریکولو، د عامه پوهاوي
-          پیاوړتیا او د ټولنې د مهمو موضوعاتو د انعکاس پر
-          ارزښت راڅرخي.
-        </p>
-      </section>
-
-      <section>
-        <h2>ټولنیز فعالیتونه او عامه پوهاوی</h2>
-        <p>
-          د ټولنیز فعال په توګه نوموړی د عامه پوهاوي، معلوماتو ته
-          د لاسرسي، روغتیا، زده‌کړو، ښځو او کورنیو د پوهاوي،
-          فرهنګي ارزښتونو او ټولنیز پرمختګ موضوعاتو ته پاملرنه کوي.
-        </p>
-        <p>
-          د هغه فعالیتونه د رسنیو له لارې د ټولنې د اړتیاوو
-          انعکاس او د مثبتو ټولنیزو بدلونونو د ملاتړ پر
-          موخه متمرکز دي.
-        </p>
+@@ -434,428 +468,440 @@
       </section>
 
       <section>
@@ -381,6 +367,32 @@
           </p>
           <div class="radio-name">ارزښت راډیو</div>
         </div>
+       
+<h3>ارزښت راډیو | Arzakht Radio</h3>
+
+<div class="radio-slogan">د ارزښتونو پالونکې</div>
+
+<p>
+  عبدالخالص صافي په ۲۰۱۸ کال کې ارزښت راډیو بنسټ‌اېښودله
+  او د دې رسنۍ د رئیس په توګه یې مشري پر غاړه لري.
+</p>
+
+<p>
+  ارزښت راډیو د عامه پوهاوي، روغتیا، زده‌کړو، ښځو او
+  کورنیو د پوهاوي، فرهنګي ارزښتونو او ټولنیز پرمختګ
+  په برخو کې فعالیت کوي. د ښځو د پوهاوي، زده‌کړو،
+  روغتیا او غږ پیاوړتیا ته ځانګړې پاملرنه لري.
+</p>
+
+<div class="radio-focus-grid">
+  <div class="radio-focus-item">📚<br>زده‌کړې او تعلیم</div>
+  <div class="radio-focus-item">❤️<br>روغتیا او پوهاوی</div>
+  <div class="radio-focus-item">👨‍👩‍👧<br>ښځې او کورنۍ</div>
+  <div class="radio-focus-item">⚖️<br>د ښځو حقونه</div>
+  <div class="radio-focus-item">🎙️<br>د ښځو غږ</div>
+  <div class="radio-focus-item">🌱<br>ټولنیز پرمختګ</div>
+</div>
+
       </section>
 
       <section>
@@ -435,7 +447,9 @@
   <div id="fa" class="language-content hidden">
     <div class="hero">
       <div class="hero-content">
-        <div class="portrait">AKS</div>
+        <img class="portrait"
+src="studio_portrait_of_the_same_man_from_the_provided.png"
+alt="Abdul Khalis Safi">
         <h1>عبدالخالص صافی</h1>
         <p class="subtitle">
           بنیان‌گذار و رئیس رادیو ارزښت |
@@ -591,7 +605,9 @@
   <div id="en" class="language-content hidden" dir="ltr">
     <div class="hero">
       <div class="hero-content">
-        <div class="portrait">AKS</div>
+        <img class="portrait"
+src="studio_portrait_of_the_same_man_from_the_provided.png"
+alt="Abdul Khalis Safi">
         <h1>Abdul Khalis Safi</h1>
         <p class="subtitle">
           Founder and Director of Arzakht Radio |
