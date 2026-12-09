@@ -1,684 +1,790 @@
-			
-<!DOCTYPE html>		
-<html lang="ps" dir="rtl">			
-<head>			
-<meta charset="UTF-8">			
-<meta name="viewport" content="width=device-width, initial-scale=1.0">			
-<meta name="description" content="Official website of Abdul Khalis Safi – Journalist, Writer, Social Activist and Founder of Arzakht Radio.">			
-<meta name="theme-color" content="#0A6591">			
-<title>Abdul Khalis Safi | Official Website</title>			
-			
-<style>			
-:root {			
---blue: #0A6591;			
---orange: #F58634;			
---gray: #D2D3D5;			
---dark: #172B3A;			
---light: #F5F8FA;			
---white: #FFFFFF;			
-}			
-			
-* { box-sizing: border-box; }			
-			
-html { scroll-behavior: smooth; }			
-			
-body {			
-margin: 0;			
-font-family: Arial, Tahoma, sans-serif;			
-color: var(--dark);			
-background: var(--white);			
-line-height: 1.9;			
-}			
-			
-a { color: inherit; text-decoration: none; }			
-			
-.top-line {			
-height: 5px;			
-background: linear-gradient(to right, var(--blue) 75%, var(--orange) 25%);			
-}			
-			
-header {			
-background: var(--white);			
-border-bottom: 1px solid #e8edf0;			
-position: sticky;			
-top: 0;			
-z-index: 10;			
-}			
-			
-.nav {			
-max-width: 1120px;			
-margin: auto;			
-padding: 15px 22px;			
-display: flex;			
-align-items: center;			
-justify-content: space-between;			
-gap: 15px;			
-}			
-			
-.brand {			
-color: var(--blue);			
-font-size: 20px;			
-font-weight: 800;			
-}			
-			
-.brand span { color: var(--orange); }			
-			
-.language button {			
-border: 1px solid #dce4e9;			
-background: white;			
-padding: 8px 12px;			
-margin-inline-start: 4px;			
-border-radius: 7px;			
-cursor: pointer;			
-font-weight: bold;			
-color: var(--dark);			
-}			
-			
-.language button.active {			
-background: var(--blue);			
-color: white;			
-border-color: var(--blue);			
-}			
-			
-			
-.hero {			
-background: linear-gradient(125deg, #073F60, #0A6591);			
-color: white;			
-padding: 50px 22px;			
-position: relative;			
-overflow: hidden;			
-text-align: start;			
-}			
-			
-.hero-content {			
-max-width: 1120px;			
-margin: auto;			
-display: grid;			
-grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);			
-grid-template-areas:			
-"portrait subtitle"			
-"portrait quote"			
-"portrait name";			
-gap: 20px 42px;			
-align-items: center;			
-direction: ltr;			
-position: relative;			
-z-index: 1;			
-}			
-			
-.hero-content .portrait {			
-grid-area: portrait;			
-width: 100%;			
-height: 410px;			
-object-fit: cover;			
-object-position: center 20%;			
-border: 5px solid #F58634;			
-border-radius: 13px;			
-display: block;			
-margin: 0;			
-box-shadow: 0 12px 30px rgba(0,0,0,.25);			
-}			
-			
-.hero-content h1 {			
-grid-area: name;			
-font-size: clamp(32px, 3.5vw, 44px);			
-line-height: 1.4;			
-color: white;			
-margin: 0;			
-padding-top: 15px;			
-border-top: 1px solid rgba(255,255,255,.22);			
-}			
-			
-.hero-content .subtitle {			
-grid-area: subtitle;			
-font-size: 19px;			
-line-height: 2;			
-color: #FFFFFF;			
-padding: 14px 20px;			
-margin: 0;			
-background: rgba(255,255,255,.09);			
-border-inline-start: 4px solid #F58634;			
-border-radius: 10px;			
-}			
-			
-.hero-content .quote {			
-grid-area: quote;			
-max-width: none;			
-margin: 0;			
-padding: 20px;			
-font-size: 18px;			
-line-height: 2;			
-color: #F5F8FA;			
-background: rgba(255,255,255,.07);			
-border: 1px solid rgba(255,255,255,.16);			
-border-inline-start: 4px solid #F58634;			
-border-radius: 12px;			
-}			
-			
-#ps .hero-content h1,			
-#ps .hero-content .subtitle,			
-#ps .hero-content .quote,			
-#fa .hero-content h1,			
-#fa .hero-content .subtitle,			
-#fa .hero-content .quote {			
-direction: rtl;			
-text-align: right;			
-}			
-			
-#en .hero-content h1,			
-#en .hero-content .subtitle,			
-#en .hero-content .quote {			
-direction: ltr;			
-text-align: left;			
-}			
-			
-@media (max-width: 800px) {			
-.hero {			
-padding: 35px 17px;			
-}			
-			
-.hero-content {			
-max-width: 540px;			
-grid-template-columns: 1fr;			
-grid-template-areas:			
-"portrait"			
-"subtitle"			
-"quote"			
-"name";			
-gap: 17px;			
-}			
-			
-.hero-content .portrait {			
-width: 190px;			
-height: 230px;			
-margin: auto;			
-}			
-			
-.hero-content h1,			
-.hero-content .subtitle,			
-.hero-content .quote {			
-text-align: center !important;			
-}			
-			
-.hero-content h1 {			
-font-size: 30px;			
-@@ -268,62 +268,171 @@
-font-size: 14px;			
-}			
-			
-.radio-card {			
-			
-.radio-card {			
-background: linear-gradient(135deg, #073F60, #0A6591);			
-color: #FFFFFF;			
-border: 2px solid #F58634;			
-border-radius: 20px;			
-padding: 32px 28px;			
-margin-top: 22px;			
-box-shadow: 0 12px 30px rgba(7,63,96,.18);			
-position: relative;			
-overflow: hidden;			
-border: 1px solid rgba(245,134,52,.7);			
-border-radius: 22px;			
-padding: 30px;			
-margin-top: 18px;			
-box-shadow: 0 14px 32px rgba(7,63,96,.16);			
-}			
-			
-.radio-card h3 {			
-color: #FFFFFF;			
-margin: 0 0 20px;			
-font-size: 27px;			
-line-height: 1.6;			
-padding-bottom: 13px;			
-border-bottom: 2px solid #F58634;			
-margin: 0 0 15px;			
-line-height: 1.7;			
-}			
-			
-.radio-slogan {			
-display: inline-block;			
-background: linear-gradient(110deg, #F58634, #FFB36B);			
-color: #073F60;			
-padding: 8px 23px;			
-border-radius: 30px;			
-font-size: 19px;			
-font-weight: 800;			
-margin: 5px 0 18px;			
-}			
-			
-.radio-card p {			
-color: #F3F7FA;			
-font-size: 17px;			
-font-size: 16px;			
-line-height: 2.1;			
-margin: 0 0 18px;			
-margin: 0 0 16px;			
-}			
-			
-.radio-name {			
-display: inline-block;			
-background: #F58634;			
-color: #073F60;			
-border-radius: 30px;			
-font-size: 21px;			
-color: #FFFFFF;			
-background: rgba(255,255,255,.10);			
-border-bottom: 3px solid #F58634;			
-font-size: 20px;			
-font-weight: bold;			
-padding: 9px 25px;			
-margin-top: 12px;			
-box-shadow: 0 4px 12px rgba(0,0,0,.15);			
-padding: 8px 17px;			
-margin-top: 15px;			
-border-radius: 7px;			
-}			
-			
-.radio-focus-grid {			
-display: grid;			
-grid-template-columns: repeat(3, minmax(0, 1fr));			
-gap: 15px;			
-margin-top: 26px;			
-}			
-			
-.radio-focus-item {			
-min-height: 155px;			
-padding: 19px 16px;			
-border: 1px solid transparent;			
-border-radius: 17px;			
-display: flex;			
-flex-direction: column;			
-justify-content: center;			
-align-items: flex-start;			
-text-align: start;			
-transition: transform .25s ease, box-shadow .25s ease;			
-box-shadow: 0 5px 14px rgba(7,63,96,.09);			
-}			
-			
-.radio-focus-item:hover {			
-transform: translateY(-5px);			
-box-shadow: 0 12px 22px rgba(7,63,96,.15);			
-}			
-			
-.radio-focus-item:nth-child(1) {			
-background: #EAF5FB;			
-color: #073F60;			
-border-color: #79BCE0;			
-}			
-			
-.radio-focus-item:nth-child(2) {			
-background: #FFF1E6;			
-color: #75421F;			
-border-color: #F58634;			
-}			
-			
-.radio-focus-item:nth-child(3) {			
-background: #F0F2F4;			
-color: #073F60;			
-border-color: #D2D3D5;			
-}			
-			
-.radio-focus-item:nth-child(4) {			
-background: #FFF4E8;			
-color: #073F60;			
-border-color: #F58634;			
-}			
-			
-.radio-focus-item:nth-child(5) {			
-background: #073F60;			
-color: #FFFFFF;			
-border-color: #F58634;			
-}			
-			
-@media (max-width: 650px) {			
-.radio-focus-item:nth-child(6) {			
-background: #E5F1F7;			
-color: #073F60;			
-border-color: #0A6591;			
-}			
-			
-.radio-focus-item .focus-icon {			
-width: 52px;			
-height: 52px;			
-display: grid;			
-place-items: center;			
-border-radius: 14px;			
-background: rgba(10,101,145,.11);			
-font-size: 29px;			
-margin-bottom: 11px;			
-}			
-			
-.radio-focus-item strong {			
-font-size: 17px;			
-line-height: 1.7;			
-}			
-			
-.radio-focus-item small {			
-font-size: 13px;			
-line-height: 1.8;			
-margin-top: 5px;			
-opacity: .85;			
-}			
-			
-.radio-focus-item:nth-child(5) .focus-icon {			
-background: rgba(245,134,52,.2);			
-}			
-			
-@media (max-width: 800px) {			
-.radio-focus-grid {			
-grid-template-columns: repeat(2, minmax(0, 1fr));			
-}			
-}			
-			
-@media (max-width: 500px) {			
-.radio-card {			
-padding: 21px 16px;			
-border-radius: 15px;			
-padding: 20px 14px;			
-border-radius: 16px;			
-}			
-			
-.radio-card h3 {			
-font-size: 22px;			
-}			
-			
-.radio-card p {			
-font-size: 15px;			
-.radio-slogan {			
-font-size: 16px;			
-}			
-			
-.radio-name {			
-font-size: 18px;			
-.radio-focus-grid {			
-grid-template-columns: 1fr;			
-gap: 11px;			
-}			
-			
-.radio-focus-item {			
-min-height: 120px;			
-padding: 16px;			
-}			
-}			
-			
-@@ -469,31 +578,70 @@
-			
-<section>			
-			
-<h3>ارزښت راډیو | Arzakht Radio</h3>			
-			
-<div class="radio-slogan">د ارزښتونو پالونکې</div>			
-<div class="radio-card">			
-			
-<p>			
-عبدالخالص صافي په ۲۰۱۸ کال کې ارزښت راډیو بنسټ‌اېښودله			
-او د دې رسنۍ د رئیس په توګه یې مشري پر غاړه لري.			
-</p>			
-<h3>ارزښت راډیو | Arzakht Radio</h3>			
-			
-<p>			
-ارزښت راډیو د عامه پوهاوي، روغتیا، زده‌کړو، ښځو او			
-کورنیو د پوهاوي، فرهنګي ارزښتونو او ټولنیز پرمختګ			
-په برخو کې فعالیت کوي. د ښځو د پوهاوي، زده‌کړو،			
-روغتیا او غږ پیاوړتیا ته ځانګړې پاملرنه لري.			
-</p>			
-<div class="radio-slogan">د ارزښتونو پالونکې</div>			
-			
-<p>			
-عبدالخالص صافي په ۲۰۱۸ کال کې ارزښت راډیو بنسټ‌اېښودله			
-او د دې رسنۍ د رئیس په توګه یې مشري پر غاړه لري.			
-</p>			
-			
-<p>			
-ارزښت راډیو د عامه پوهاوي، روغتیا، زده‌کړو، ښځو او کورنیو			
-د پوهاوي، فرهنګي ارزښتونو او ټولنیز پرمختګ په برخو کې			
-فعالیت کوي. د ښځو پوهاوي، زده‌کړو، روغتیا او د هغوی			
-د غږ پیاوړتیا ته ځانګړې پاملرنه لري.			
-</p>			
-			
-<div class="radio-focus-grid">			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">📚</span>			
-<strong>زده‌کړې او تعلیم</strong>			
-<small>د پوهې او زده‌کړې د فرصتونو پراختیا</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">❤️</span>			
-<strong>روغتیا او پوهاوی</strong>			
-<small>روغتیايي معلومات او عامه پوهاوی</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">👨👩👧</span>
-		
-<strong>ښځې او کورنۍ</strong>			
-<small>د کورنۍ اړیکې او ټولنیز پوهاوی</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">⚖️</span>			
-<strong>د ښځو حقونه</strong>			
-<small>د حقونو او حقوقي معلوماتو پوهاوی</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">🎙️</span>			
-<strong>د ښځو غږ</strong>			
-<small>د ښځو نظرونه، تجربې او خبرې</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">🌱</span>			
-<strong>ټولنیز پرمختګ</strong>			
-<small>مثبت بدلون او فرهنګي ارزښتونه</small>			
-</div>			
-			
-</div>			
-			
-<div class="radio-name">ارزښت راډیو | د ارزښتونو پالونکې</div>			
-			
-<div class="radio-focus-grid">			
-<div class="radio-focus-item">📚<br>زده‌کړې او تعلیم</div>			
-<div class="radio-focus-item">❤️<br>روغتیا او پوهاوی</div>			
-<div class="radio-focus-item">👨👩👧<br>ښځې او کورنۍ</div>
-		
-<div class="radio-focus-item">⚖️<br>د ښځو حقونه</div>			
-<div class="radio-focus-item">🎙️<br>د ښځو غږ</div>			
-<div class="radio-focus-item">🌱<br>ټولنیز پرمختګ</div>			
-</div>			
-			
-			
-</section>			
-			
-<section>			
-@@ -638,19 +786,69 @@
-			
-<section>			
-<h2>بنیان‌گذاری رادیو ارزښت</h2>			
-<div class="radio-card">			
-<h3>رادیو ارزښت | Arzakht Radio</h3>			
-<p>			
-عبدالخالص صافی در سال ۲۰۱۸ رادیو ارزښت را بنیان‌گذاری			
-کرد و رهبری این رسانه را به عنوان رئیس بر عهده دارد.			
-</p>			
-<p>			
-رادیو ارزښت در بخش‌های آگاهی‌دهی عامه، صحت،			
-آموزش، آگاهی زنان و خانواده‌ها، ارزش‌های فرهنگی،			
-توسعه اجتماعی و معلومات عامه فعالیت می‌کند.			
-</p>			
-<div class="radio-name">رادیو ارزښت</div>			
-</div>			
-			
-<div class="radio-card">			
-			
-<h3>رادیو ارزښت | Arzakht Radio</h3>			
-			
-<div class="radio-slogan">پرورش‌دهندهٔ ارزش‌ها</div>			
-			
-<p>			
-عبدالخالص صافی در سال ۲۰۱۸ رادیو ارزښت را بنیان‌گذاری کرد			
-و رهبری این رسانه را به عنوان رئیس بر عهده دارد.			
-</p>			
-			
-<p>			
-رادیو ارزښت در بخش‌های آگاهی‌دهی عامه، صحت، آموزش،			
-زنان و خانواده، ارزش‌های فرهنگی و توسعه اجتماعی فعالیت می‌کند.			
-این رسانه به آگاهی، آموزش، صحت و تقویت صدای زنان			
-توجه ویژه دارد.			
-</p>			
-			
-<div class="radio-focus-grid">			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">📚</span>			
-<strong>آموزش و تعلیم</strong>			
-<small>گسترش دانش و فرصت‌های آموزشی</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">❤️</span>			
-<strong>صحت و آگاهی</strong>			
-<small>معلومات صحی و آگاهی عامه</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">👨👩👧</span>
-		
-<strong>زنان و خانواده</strong>			
-<small>روابط خانوادگی و آگاهی اجتماعی</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">⚖️</span>			
-<strong>حقوق زنان</strong>			
-<small>آگاهی از حقوق و معلومات قانونی</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">🎙️</span>			
-<strong>صدای زنان</strong>			
-<small>دیدگاه‌ها و تجربه‌های زنان</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">🌱</span>			
-<strong>توسعه اجتماعی</strong>			
-<small>تغییر مثبت و ارزش‌های فرهنگی</small>			
-</div>			
-			
-</div>			
-			
-<div class="radio-name">رادیو ارزښت | پرورش‌دهندهٔ ارزش‌ها</div>			
-			
-</div>			
-			
-</section>			
-			
-<section>			
-@@ -795,41 +993,87 @@
-			
-<section>			
-<h2>Founding of Arzakht Radio</h2>			
-<div class="radio-card">			
-<h3>Arzakht Radio | ارزښت راډیو</h3>			
-<p>			
-In 2018, Abdul Khalis Safi founded Arzakht Radio			
-and assumed leadership of the media organization			
-as its Director.			
-</p>			
-<p>			
-Arzakht Radio works in public awareness, health,			
-education, women's and family awareness, cultural values,			
-social development, and public information.			
-</p>			
-<div class="radio-name">Arzakht Radio</div>			
-</div>			
-			
-<h3>Arzakht Radio | ارزښت راډیو</h3>			
-			
-<div class="radio-slogan">Guardian of Values</div>			
-			
-<p>			
-In 2018, Abdul Khalis Safi founded Arzakht Radio			
-and leads the media organization as its Director.			
-</p>			
-			
-<p>			
-Arzakht Radio works in public awareness, health,			
-education, women and family awareness, cultural values,			
-and social development. It gives special attention to			
-women's education, health, awareness, and amplifying			
-their voices in society.			
-</p>			
-			
-<div class="radio-focus-grid">			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">📚</span>			
-<strong>Education</strong>			
-<small>Knowledge and learning opportunities</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">❤️</span>			
-<strong>Health & Awareness</strong>			
-<small>Health information and public awareness</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">👨👩👧</span>
-		
-<strong>Women & Family</strong>			
-<small>Family relationships and social awareness</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">⚖️</span>			
-<strong>Women's Rights</strong>			
-<small>Rights and legal awareness</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">🎙️</span>			
-<strong>Women's Voices</strong>			
-<small>Women's views, experiences and stories</small>			
-</div>			
-			
-<div class="radio-focus-item">			
-<span class="focus-icon">🌱</span>			
-<strong>Social Development</strong>			
-<small>Positive change and cultural values</small>			
-</div>			
-			
-</div>			
-			
-<div class="radio-name">Arzakht Radio | Guardian of Values</div>			
-			
-</section>			
-			
-<section>			
-<h2>International Cooperation and Project Experience</h2>			
-<p>			
-He has experience working with various international			
-organizations and institutions and has contributed to			
-project coordination, management, and implementation.			
-</p>			
-<p>			
-This experience reflects the importance of professional			
-relationships and collaborative work in media,			
-public awareness, and social initiatives.			
-</p>			
-</section>			
-			
-<section>			
-<h2>Professional Interests</h2>			
-<p>His key professional interests include:</p>			
-<div class="interests">			
-<span class="tag">Journalism</span>			
-<span class="tag">Media Management</span>			
-<span class="tag">Writing</span>			
-<span class="tag">Independent Media</span>			
 
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website of Abdul Khalis Safi – Journalist, Writer, Social Activist and Founder of Arzakht Radio.">
+  <meta name="theme-color" content="#0A6591">
+  <title>Abdul Khalis Safi | Official Website</title>
+
+  <style>
+    :root {
+      --blue: #0A6591;
+      --orange: #F58634;
+      --gray: #D2D3D5;
+      --dark: #172B3A;
+      --light: #F5F8FA;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Tahoma, sans-serif;
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.9;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .top-line {
+      height: 5px;
+      background: linear-gradient(to right, var(--blue) 75%, var(--orange) 25%);
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid #e8edf0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      max-width: 1120px;
+      margin: auto;
+      padding: 15px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .brand {
+      color: var(--blue);
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .brand span { color: var(--orange); }
+
+    .language button {
+      border: 1px solid #dce4e9;
+      background: white;
+      padding: 8px 12px;
+      margin-inline-start: 4px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: bold;
+      color: var(--dark);
+    }
+
+    .language button.active {
+      background: var(--blue);
+      color: white;
+      border-color: var(--blue);
+    }
+
+    .hero {
+      background: linear-gradient(130deg, #073F60, #0A6591);
+      color: white;
+      padding: 75px 22px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 250px;
+      height: 250px;
+      border: 35px solid rgba(255,255,255,.06);
+      border-radius: 50%;
+      top: -120px;
+      inset-inline-end: -70px;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .portrait {
+      width: 126px;
+      height: 126px;
+      border-radius: 50%;
+      border: 4px solid rgba(255,255,255,.85);
+      background: #ffffff;
+      color: var(--blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 800;
+      margin: 0 auto 22px;
+      box-shadow: 0 8px 25px rgba(0,0,0,.2);
+    }
+
+    .hero h1 {
+      font-size: clamp(29px, 5vw, 45px);
+      line-height: 1.4;
+      margin: 0 0 12px;
+    }
+
+    .hero .subtitle {
+      color: #f1f6f9;
+      font-size: 17px;
+      margin: 0 auto 20px;
+    }
+
+    .hero .quote {
+      max-width: 680px;
+      margin: 22px auto 0;
+      padding: 14px 18px;
+      border-inline-start: 4px solid var(--orange);
+      background: rgba(255,255,255,.09);
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 25px 22px 65px;
+    }
+
+    section {
+      padding: 35px 0;
+      border-bottom: 1px solid #e9eef1;
+    }
+
+    section h2 {
+      color: var(--blue);
+      font-size: 25px;
+      margin: 0 0 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    section h2::before {
+      content: "";
+      width: 5px;
+      height: 27px;
+      border-radius: 5px;
+      background: var(--orange);
+      display: inline-block;
+    }
+
+    section p {
+      margin: 0 0 14px;
+      font-size: 16px;
+      color: #425563;
+    }
+
+    .highlight {
+      background: var(--light);
+      border-radius: 12px;
+      padding: 22px;
+      border-inline-start: 4px solid var(--orange);
+    }
+
+    .interests {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .tag {
+      background: #edf5f9;
+      color: var(--blue);
+      border: 1px solid #d8e8f0;
+      padding: 7px 13px;
+      border-radius: 25px;
+      font-size: 14px;
+    }
+
+    .radio-card {
+      background: var(--blue);
+      color: white;
+      border-radius: 14px;
+      padding: 25px;
+      margin-top: 15px;
+    }
+
+    .radio-card h3 {
+      color: white;
+      margin-top: 0;
+      font-size: 23px;
+    }
+
+    .radio-card p { color: #edf6fa; }
+
+    .radio-name {
+      display: inline-block;
+      color: white;
+      border-bottom: 3px solid var(--orange);
+      font-size: 20px;
+      font-weight: bold;
+      padding-bottom: 4px;
+    }
+
+    footer {
+      background: #073F60;
+      color: white;
+      text-align: center;
+      padding: 28px 18px;
+    }
+
+    footer .footer-brand {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    footer .orange { color: var(--orange); }
+
+    footer p {
+      margin: 5px;
+      color: #dceaf1;
+      font-size: 14px;
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 600px) {
+      .nav { padding: 12px 14px; }
+      .brand { font-size: 17px; }
+      .language button { padding: 7px 9px; font-size: 12px; }
+      .hero { padding: 55px 17px; }
+      main { padding: 12px 18px 45px; }
+      section { padding: 27px 0; }
+      section h2 { font-size: 22px; }
+      section p { font-size: 15px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-line"></div>
+
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#">ABDUL KHALIS <span>SAFI</span></a>
+      <div class="language" aria-label="Select language">
+        <button class="active" data-lang="ps">پښتو</button>
+        <button data-lang="fa">دری</button>
+        <button data-lang="en">English</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PASHTO -->
+  <div id="ps" class="language-content">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="portrait">AKS</div>
+        <h1>عبدالخالص صافي</h1>
+        <p class="subtitle">
+          د ارزښت راډیو بنسټ‌اېښودونکی او رئیس |
+          ژورنالیست | لیکوال | ټولنیز فعال | د رسنیو مسلکي فعال
+        </p>
+        <div class="quote">
+          رسنۍ د پوهاوي، مثبت بدلون او د ټولنې د غږ د پیاوړتیا یوه مهمه وسیله ده.
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section>
+        <h2>لنډه پېژندنه</h2>
+        <p>
+          عبدالخالص صافي افغان ژورنالیست، لیکوال، ټولنیز فعال او د رسنیو
+          مسلکي فعال دی، چې د ژورنالیزم، رسنیز مدیریت، عامه پوهاوي او
+          ټولنیز مشارکت په برخو کې مسلکي تجربه لري. نوموړی د ارزښت راډیو
+          بنسټ‌اېښودونکی او رئیس دی.
+        </p>
+        <p>
+          د هغه مسلکي فعالیتونه د معلوماتو خپرولو، د خلکو د پوهاوي لوړولو،
+          د ټولنیزو موضوعاتو د انعکاس او د خپلواکو رسنیو د پیاوړتیا پر
+          ارزښت ولاړ دي.
+        </p>
+      </section>
+
+      <section>
+        <h2>لومړنی ژوند او زده‌کړې</h2>
+        <p>
+          عبدالخالص صافي د افغانستان د لغمان ولایت د علیشنګ ولسوالۍ
+          په صبرآباد کلي کې زېږېدلی دی. د ژوند ډېره برخه یې د ننګرهار
+          ولایت په جلال‌آباد ښار کې تېره کړې ده.
+        </p>
+        <p>
+          نوموړي خپلې لومړنۍ او منځنۍ زده‌کړې د عبدالرحمن پژواک
+          په لېسه کې بشپړې کړې او وروسته یې د ننګرهار پوهنتون
+          د اقتصاد پوهنځي زده‌کړې ترسره کړې.
+        </p>
+      </section>
+
+      <section>
+        <h2>ژورنالېستي او مسلکي تجربه</h2>
+        <p>
+          صافي په ۲۰۱۰ کال کې د رسنیو په برخه کې خپل مسلکي فعالیت پیل کړ.
+          له هغه وخت راهیسې یې د افغانستان له بېلابېلو رسنیو سره په
+          مسلکي، اجرایي او مدیریتي برخو کې کار کړی دی.
+        </p>
+        <p>
+          د هغه تجربه د رسنیزو پروګرامونو په طرحه او همغږۍ، د عامه
+          پوهاوي فعالیتونو، د ټولنیزو کمپاینونو په تنظیم او د
+          پروژو په همغږۍ او پلي کولو کې رانغاړي.
+        </p>
+      </section>
+
+      <section>
+        <h2>لیکوالي او فکري لیدلوری</h2>
+        <p>
+          عبدالخالص صافي د لیکوال په توګه د بېلابېلو ټولنیزو،
+          فرهنګي، ښوونیزو، روغتیايي او رسنیزو موضوعاتو په اړه
+          ګڼې مقالې او لیکنې کړې دي.
+        </p>
+        <p>
+          د هغه لیکنیز فعالیت د معلوماتو شریکولو، د عامه پوهاوي
+          پیاوړتیا او د ټولنې د مهمو موضوعاتو د انعکاس پر
+          ارزښت راڅرخي.
+        </p>
+      </section>
+
+      <section>
+        <h2>ټولنیز فعالیتونه او عامه پوهاوی</h2>
+        <p>
+          د ټولنیز فعال په توګه نوموړی د عامه پوهاوي، معلوماتو ته
+          د لاسرسي، روغتیا، زده‌کړو، ښځو او کورنیو د پوهاوي،
+          فرهنګي ارزښتونو او ټولنیز پرمختګ موضوعاتو ته پاملرنه کوي.
+        </p>
+        <p>
+          د هغه فعالیتونه د رسنیو له لارې د ټولنې د اړتیاوو
+          انعکاس او د مثبتو ټولنیزو بدلونونو د ملاتړ پر
+          موخه متمرکز دي.
+        </p>
+      </section>
+
+      <section>
+        <h2>د ارزښت راډیو بنسټ‌اېښودنه</h2>
+        <div class="radio-card">
+          <h3>ارزښت راډیو | Arzakht Radio</h3>
+          <p>
+            عبدالخالص صافي په ۲۰۱۸ کال کې ارزښت راډیو بنسټ‌اېښودله
+            او د دې رسنۍ د رئیس په توګه یې مشري پر غاړه لري.
+          </p>
+          <p>
+            ارزښت راډیو د عامه پوهاوي، روغتیا، زده‌کړو، ښځو او
+            کورنیو د پوهاوي، فرهنګي ارزښتونو، ټولنیز پرمختګ او
+            عامه معلوماتو په برخو کې فعالیت کوي.
+          </p>
+          <div class="radio-name">ارزښت راډیو</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>نړیواله همکاري او د پروژو تجربه</h2>
+        <p>
+          نوموړي له بېلابېلو نړیوالو بنسټونو او ادارو سره د
+          همکارۍ تجربه لري او د پروژو په همغږۍ، مدیریت او
+          پلي کولو کې یې ونډه اخیستې ده.
+        </p>
+        <p>
+          دغه تجربه د رسنیو، عامه پوهاوي او ټولنیزو فعالیتونو
+          په برخو کې د مسلکي اړیکو او ګډ کار پر اهمیت ولاړه ده.
+        </p>
+      </section>
+
+      <section>
+        <h2>مسلکي برخې او علاقې</h2>
+        <p>د نوموړي د مسلکي علاقې او فعالیت مهمې برخې عبارت دي له:</p>
+        <div class="interests">
+          <span class="tag">ژورنالېزم</span>
+          <span class="tag">رسنیز مدیریت</span>
+          <span class="tag">لیکوالي</span>
+          <span class="tag">خپلواکې رسنۍ</span>
+          <span class="tag">د بیان ازادي</span>
+          <span class="tag">عامه پوهاوی</span>
+          <span class="tag">ټولنیز مشارکت</span>
+          <span class="tag">د پروژو همغږي</span>
+          <span class="tag">ښوونه او روزنه</span>
+          <span class="tag">روغتیا</span>
+          <span class="tag">فرهنګ</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>لیدلوری او مسلکي ارزښتونه</h2>
+        <div class="highlight">
+          <p>
+            د عبدالخالص صافي مسلکي لیدلوری د باکیفیته ژورنالېزم،
+            خپلواکو رسنیو، د معلوماتو د لاسرسي، عامه پوهاوي او
+            د ټولنې د مثبت پرمختګ پر ملاتړ ولاړ دی.
+          </p>
+          <p>
+            هغه رسنۍ د ټولنې د غږ، د معلوماتو د شریکولو او
+            د خلکو د پوهاوي د پیاوړتیا یوه مهمه وسیله ګڼي.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- DARI -->
+  <div id="fa" class="language-content hidden">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="portrait">AKS</div>
+        <h1>عبدالخالص صافی</h1>
+        <p class="subtitle">
+          بنیان‌گذار و رئیس رادیو ارزښت |
+          ژورنالیست | نویسنده | فعال اجتماعی | فعال حرفه‌ای رسانه‌ای
+        </p>
+        <div class="quote">
+          رسانه‌ها ابزار مهمی برای آگاهی‌دهی، تغییر مثبت و تقویت صدای جامعه هستند.
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section>
+        <h2>معرفی کوتاه</h2>
+        <p>
+          عبدالخالص صافی ژورنالیست، نویسنده، فعال اجتماعی و
+          فعال حرفه‌ای رسانه‌ای افغان است که در عرصه‌های
+          ژورنالیزم، مدیریت رسانه، آگاهی‌دهی عامه و مشارکت
+          اجتماعی تجربه حرفه‌ای دارد. او بنیان‌گذار و رئیس
+          رادیو ارزښت است.
+        </p>
+        <p>
+          فعالیت‌های حرفه‌ای او بر نشر اطلاعات، ارتقای آگاهی مردم،
+          بازتاب موضوعات اجتماعی و حمایت از رسانه‌های مستقل
+          متمرکز است.
+        </p>
+      </section>
+
+      <section>
+        <h2>زندگی اولیه و تحصیلات</h2>
+        <p>
+          عبدالخالص صافی در قریه صبرآباد، ولسوالی علیشنگ،
+          ولایت لغمان افغانستان به دنیا آمده است.
+          بخش عمده زندگی خود را در شهر جلال‌آباد،
+          ولایت ننگرهار سپری کرده است.
+        </p>
+        <p>
+          او تحصیلات مکتب را در لیسه عبدالرحمن پژواک به پایان
+          رسانده و سپس در پوهنځی اقتصاد پوهنتون ننگرهار
+          به تحصیلات عالی پرداخته است.
+        </p>
+      </section>
+
+      <section>
+        <h2>تجربه ژورنالیستی و حرفه‌ای</h2>
+        <p>
+          صافی فعالیت حرفه‌ای خود را در عرصه رسانه‌ها در سال
+          ۲۰۱۰ آغاز کرد. از آن زمان تاکنون با رسانه‌های مختلف
+          افغانستان در بخش‌های مسلکی، اجرایی و مدیریتی همکاری
+          داشته است.
+        </p>
+        <p>
+          تجربه او شامل طرح و هماهنگی برنامه‌های رسانه‌ای،
+          فعالیت‌های آگاهی‌دهی عامه، تنظیم کمپاین‌های اجتماعی
+          و هماهنگی و تطبیق پروژه‌ها می‌شود.
+        </p>
+      </section>
+
+      <section>
+        <h2>نویسندگی و دیدگاه فکری</h2>
+        <p>
+          عبدالخالص صافی به عنوان نویسنده، مقالات و نوشته‌های
+          متعددی درباره موضوعات گوناگون اجتماعی، فرهنگی،
+          آموزشی، صحی و رسانه‌ای نوشته است.
+        </p>
+        <p>
+          فعالیت‌های نوشتاری او بر شریک‌سازی معلومات،
+          تقویت آگاهی عامه و بازتاب موضوعات مهم جامعه
+          تمرکز دارد.
+        </p>
+      </section>
+
+      <section>
+        <h2>فعالیت‌های اجتماعی و آگاهی‌دهی عامه</h2>
+        <p>
+          او به عنوان فعال اجتماعی به موضوعات آگاهی‌دهی عامه،
+          دسترسی به اطلاعات، صحت، آموزش، آگاهی زنان و خانواده‌ها،
+          ارزش‌های فرهنگی و توسعه اجتماعی توجه دارد.
+        </p>
+        <p>
+          فعالیت‌های او با هدف بازتاب نیازهای جامعه از طریق
+          رسانه‌ها و حمایت از تغییرات مثبت اجتماعی انجام می‌شود.
+        </p>
+      </section>
+
+      <section>
+        <h2>بنیان‌گذاری رادیو ارزښت</h2>
+        <div class="radio-card">
+          <h3>رادیو ارزښت | Arzakht Radio</h3>
+          <p>
+            عبدالخالص صافی در سال ۲۰۱۸ رادیو ارزښت را بنیان‌گذاری
+            کرد و رهبری این رسانه را به عنوان رئیس بر عهده دارد.
+          </p>
+          <p>
+            رادیو ارزښت در بخش‌های آگاهی‌دهی عامه، صحت،
+            آموزش، آگاهی زنان و خانواده‌ها، ارزش‌های فرهنگی،
+            توسعه اجتماعی و معلومات عامه فعالیت می‌کند.
+          </p>
+          <div class="radio-name">رادیو ارزښت</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>همکاری‌های بین‌المللی و تجربه پروژه‌ها</h2>
+        <p>
+          او تجربه همکاری با نهادها و سازمان‌های مختلف بین‌المللی
+          را دارد و در هماهنگی، مدیریت و تطبیق پروژه‌ها
+          سهم گرفته است.
+        </p>
+        <p>
+          این تجربه بر اهمیت روابط مسلکی و همکاری مشترک
+          در عرصه رسانه‌ها، آگاهی‌دهی عامه و فعالیت‌های
+          اجتماعی استوار است.
+        </p>
+      </section>
+
+      <section>
+        <h2>حوزه‌های تخصصی و علاقه‌مندی‌ها</h2>
+        <p>مهم‌ترین حوزه‌های فعالیت و علاقه‌مندی او عبارت‌اند از:</p>
+        <div class="interests">
+          <span class="tag">ژورنالیزم</span>
+          <span class="tag">مدیریت رسانه</span>
+          <span class="tag">نویسندگی</span>
+          <span class="tag">رسانه‌های مستقل</span>
+          <span class="tag">آزادی بیان</span>
+          <span class="tag">آگاهی‌دهی عامه</span>
+          <span class="tag">مشارکت اجتماعی</span>
+          <span class="tag">هماهنگی پروژه‌ها</span>
+          <span class="tag">آموزش</span>
+          <span class="tag">صحت</span>
+          <span class="tag">فرهنگ</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>دیدگاه و ارزش‌های حرفه‌ای</h2>
+        <div class="highlight">
+          <p>
+            دیدگاه حرفه‌ای عبدالخالص صافی بر حمایت از ژورنالیزم
+            باکیفیت، رسانه‌های مستقل، دسترسی به اطلاعات،
+            آگاهی‌دهی عامه و توسعه مثبت جامعه استوار است.
+          </p>
+          <p>
+            او رسانه‌ها را وسیله‌ای مهم برای بازتاب صدای جامعه،
+            شریک‌سازی اطلاعات و تقویت آگاهی مردم می‌داند.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ENGLISH -->
+  <div id="en" class="language-content hidden" dir="ltr">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="portrait">AKS</div>
+        <h1>Abdul Khalis Safi</h1>
+        <p class="subtitle">
+          Founder and Director of Arzakht Radio |
+          Journalist | Writer | Social Activist | Media Professional
+        </p>
+        <div class="quote">
+          Media is an essential platform for awareness, positive change,
+          and amplifying the voice of communities.
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section>
+        <h2>About</h2>
+        <p>
+          Abdul Khalis Safi is an Afghan journalist, writer, social activist,
+          and media professional with experience in journalism, media
+          management, public awareness, and community engagement.
+          He is the founder and director of Arzakht Radio.
+        </p>
+        <p>
+          His professional work focuses on information sharing,
+          raising public awareness, reflecting social issues,
+          and supporting independent media.
+        </p>
+      </section>
+
+      <section>
+        <h2>Early Life and Education</h2>
+        <p>
+          Abdul Khalis Safi was born in Sabr Abad village,
+          Alishing District, Laghman Province, Afghanistan.
+          He spent much of his life in Jalalabad city, Nangarhar.
+        </p>
+        <p>
+          He completed his school education at Abdul Rahman Pazhwak
+          High School and later pursued studies at the Faculty
+          of Economics, Nangarhar University.
+        </p>
+      </section>
+
+      <section>
+        <h2>Journalism and Professional Experience</h2>
+        <p>
+          Safi began his professional journey in the media sector in 2010.
+          Since then, he has worked with various media organizations
+          across Afghanistan in professional, operational,
+          and managerial roles.
+        </p>
+        <p>
+          His experience includes media programme planning and
+          coordination, public awareness activities, social campaign
+          coordination, and project coordination and implementation.
+        </p>
+      </section>
+
+      <section>
+        <h2>Writing and Intellectual Perspective</h2>
+        <p>
+          As a writer, Abdul Khalis Safi has written numerous articles
+          and pieces covering a range of social, cultural, educational,
+          health, and media-related subjects.
+        </p>
+        <p>
+          His writing focuses on sharing information, strengthening
+          public awareness, and highlighting issues of importance
+          to society.
+        </p>
+      </section>
+
+      <section>
+        <h2>Social Engagement and Public Awareness</h2>
+        <p>
+          As a social activist, he is interested in public awareness,
+          access to information, health, education, women's and
+          family awareness, cultural values, and social development.
+        </p>
+        <p>
+          His work aims to reflect community needs through media
+          and support constructive social change.
+        </p>
+      </section>
+
+      <section>
+        <h2>Founding of Arzakht Radio</h2>
+        <div class="radio-card">
+          <h3>Arzakht Radio | ارزښت راډیو</h3>
+          <p>
+            In 2018, Abdul Khalis Safi founded Arzakht Radio
+            and assumed leadership of the media organization
+            as its Director.
+          </p>
+          <p>
+            Arzakht Radio works in public awareness, health,
+            education, women's and family awareness, cultural values,
+            social development, and public information.
+          </p>
+          <div class="radio-name">Arzakht Radio</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>International Cooperation and Project Experience</h2>
+        <p>
+          He has experience working with various international
+          organizations and institutions and has contributed to
+          project coordination, management, and implementation.
+        </p>
+        <p>
+          This experience reflects the importance of professional
+          relationships and collaborative work in media,
+          public awareness, and social initiatives.
+        </p>
+      </section>
+
+      <section>
+        <h2>Professional Interests</h2>
+        <p>His key professional interests include:</p>
+        <div class="interests">
+          <span class="tag">Journalism</span>
+          <span class="tag">Media Management</span>
+          <span class="tag">Writing</span>
+          <span class="tag">Independent Media</span>
+          <span class="tag">Freedom of Expression</span>
+          <span class="tag">Public Awareness</span>
+          <span class="tag">Community Engagement</span>
+          <span class="tag">Project Coordination</span>
+          <span class="tag">Education</span>
+          <span class="tag">Health</span>
+          <span class="tag">Culture</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Vision and Professional Values</h2>
+        <div class="highlight">
+          <p>
+            Abdul Khalis Safi's professional vision is grounded in
+            supporting quality journalism, independent media,
+            access to information, public awareness, and
+            positive social development.
+          </p>
+          <p>
+            He views media as an important platform for reflecting
+            the voice of communities, sharing information,
+            and strengthening public awareness.
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer-brand">
+      ABDUL KHALIS <span class="orange">SAFI</span>
+    </div>
+    <p>Journalist | Writer | Social Activist | Media Professional</p>
+    <p>Founder and Director of Arzakht Radio</p>
+    <p>© <span id="year"></span> Abdul Khalis Safi. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll(".language button");
+    const pages = document.querySelectorAll(".language-content");
+
+    function setLanguage(lang) {
+      pages.forEach(page => {
+        page.classList.toggle("hidden", page.id !== lang);
+      });
+
+      buttons.forEach(button => {
+        button.classList.toggle("active", button.dataset.lang === lang);
+      });
+
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+
+      document.title = lang === "ps"
+        ? "عبدالخالص صافي | رسمي وېب‌پاڼه"
+        : lang === "fa"
+        ? "عبدالخالص صافی | وب‌سایت رسمی"
+        : "Abdul Khalis Safi | Official Website";
+    }
+
+    buttons.forEach(button => {
+      button.addEventListener("click", () => {
+        setLanguage(button.dataset.lang);
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    setLanguage("ps");
+  </script>
+</body>
+</html>
