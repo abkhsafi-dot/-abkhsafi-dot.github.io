@@ -268,62 +268,171 @@
       font-size: 14px;
     }
 
-    .radio-card {
+   
+.radio-card {
   background: linear-gradient(135deg, #073F60, #0A6591);
   color: #FFFFFF;
-  border: 2px solid #F58634;
-  border-radius: 20px;
-  padding: 32px 28px;
-  margin-top: 22px;
-  box-shadow: 0 12px 30px rgba(7,63,96,.18);
-  position: relative;
-  overflow: hidden;
+  border: 1px solid rgba(245,134,52,.7);
+  border-radius: 22px;
+  padding: 30px;
+  margin-top: 18px;
+  box-shadow: 0 14px 32px rgba(7,63,96,.16);
 }
 
 .radio-card h3 {
   color: #FFFFFF;
-  margin: 0 0 20px;
   font-size: 27px;
-  line-height: 1.6;
-  padding-bottom: 13px;
-  border-bottom: 2px solid #F58634;
+  margin: 0 0 15px;
+  line-height: 1.7;
+}
+
+.radio-slogan {
+  display: inline-block;
+  background: linear-gradient(110deg, #F58634, #FFB36B);
+  color: #073F60;
+  padding: 8px 23px;
+  border-radius: 30px;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 5px 0 18px;
 }
 
 .radio-card p {
   color: #F3F7FA;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 2.1;
-  margin: 0 0 18px;
+  margin: 0 0 16px;
 }
 
 .radio-name {
   display: inline-block;
-  background: #F58634;
-  color: #073F60;
-  border-radius: 30px;
-  font-size: 21px;
+  color: #FFFFFF;
+  background: rgba(255,255,255,.10);
+  border-bottom: 3px solid #F58634;
+  font-size: 20px;
   font-weight: bold;
-  padding: 9px 25px;
-  margin-top: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+  padding: 8px 17px;
+  margin-top: 15px;
+  border-radius: 7px;
 }
 
-@media (max-width: 650px) {
+.radio-focus-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 26px;
+}
+
+.radio-focus-item {
+  min-height: 155px;
+  padding: 19px 16px;
+  border: 1px solid transparent;
+  border-radius: 17px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: start;
+  transition: transform .25s ease, box-shadow .25s ease;
+  box-shadow: 0 5px 14px rgba(7,63,96,.09);
+}
+
+.radio-focus-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 22px rgba(7,63,96,.15);
+}
+
+.radio-focus-item:nth-child(1) {
+  background: #EAF5FB;
+  color: #073F60;
+  border-color: #79BCE0;
+}
+
+.radio-focus-item:nth-child(2) {
+  background: #FFF1E6;
+  color: #75421F;
+  border-color: #F58634;
+}
+
+.radio-focus-item:nth-child(3) {
+  background: #F0F2F4;
+  color: #073F60;
+  border-color: #D2D3D5;
+}
+
+.radio-focus-item:nth-child(4) {
+  background: #FFF4E8;
+  color: #073F60;
+  border-color: #F58634;
+}
+
+.radio-focus-item:nth-child(5) {
+  background: #073F60;
+  color: #FFFFFF;
+  border-color: #F58634;
+}
+
+.radio-focus-item:nth-child(6) {
+  background: #E5F1F7;
+  color: #073F60;
+  border-color: #0A6591;
+}
+
+.radio-focus-item .focus-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: rgba(10,101,145,.11);
+  font-size: 29px;
+  margin-bottom: 11px;
+}
+
+.radio-focus-item strong {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.radio-focus-item small {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 5px;
+  opacity: .85;
+}
+
+.radio-focus-item:nth-child(5) .focus-icon {
+  background: rgba(245,134,52,.2);
+}
+
+@media (max-width: 800px) {
+  .radio-focus-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
   .radio-card {
-    padding: 21px 16px;
-    border-radius: 15px;
+    padding: 20px 14px;
+    border-radius: 16px;
   }
 
   .radio-card h3 {
     font-size: 22px;
   }
 
-  .radio-card p {
-    font-size: 15px;
+  .radio-slogan {
+    font-size: 16px;
   }
 
-  .radio-name {
-    font-size: 18px;
+  .radio-focus-grid {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .radio-focus-item {
+    min-height: 120px;
+    padding: 16px;
   }
 }
 
@@ -469,30 +578,69 @@ alt="Abdul Khalis Safi">
 
       <section>
        
-<h3>ارزښت راډیو | Arzakht Radio</h3>
 
-<div class="radio-slogan">د ارزښتونو پالونکې</div>
+<div class="radio-card">
 
-<p>
-  عبدالخالص صافي په ۲۰۱۸ کال کې ارزښت راډیو بنسټ‌اېښودله
-  او د دې رسنۍ د رئیس په توګه یې مشري پر غاړه لري.
-</p>
+  <h3>ارزښت راډیو | Arzakht Radio</h3>
 
-<p>
-  ارزښت راډیو د عامه پوهاوي، روغتیا، زده‌کړو، ښځو او
-  کورنیو د پوهاوي، فرهنګي ارزښتونو او ټولنیز پرمختګ
-  په برخو کې فعالیت کوي. د ښځو د پوهاوي، زده‌کړو،
-  روغتیا او غږ پیاوړتیا ته ځانګړې پاملرنه لري.
-</p>
+  <div class="radio-slogan">د ارزښتونو پالونکې</div>
 
-<div class="radio-focus-grid">
-  <div class="radio-focus-item">📚<br>زده‌کړې او تعلیم</div>
-  <div class="radio-focus-item">❤️<br>روغتیا او پوهاوی</div>
-  <div class="radio-focus-item">👨‍👩‍👧<br>ښځې او کورنۍ</div>
-  <div class="radio-focus-item">⚖️<br>د ښځو حقونه</div>
-  <div class="radio-focus-item">🎙️<br>د ښځو غږ</div>
-  <div class="radio-focus-item">🌱<br>ټولنیز پرمختګ</div>
+  <p>
+    عبدالخالص صافي په ۲۰۱۸ کال کې ارزښت راډیو بنسټ‌اېښودله
+    او د دې رسنۍ د رئیس په توګه یې مشري پر غاړه لري.
+  </p>
+
+  <p>
+    ارزښت راډیو د عامه پوهاوي، روغتیا، زده‌کړو، ښځو او کورنیو
+    د پوهاوي، فرهنګي ارزښتونو او ټولنیز پرمختګ په برخو کې
+    فعالیت کوي. د ښځو پوهاوي، زده‌کړو، روغتیا او د هغوی
+    د غږ پیاوړتیا ته ځانګړې پاملرنه لري.
+  </p>
+
+  <div class="radio-focus-grid">
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">📚</span>
+      <strong>زده‌کړې او تعلیم</strong>
+      <small>د پوهې او زده‌کړې د فرصتونو پراختیا</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">❤️</span>
+      <strong>روغتیا او پوهاوی</strong>
+      <small>روغتیايي معلومات او عامه پوهاوی</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">👨‍👩‍👧</span>
+      <strong>ښځې او کورنۍ</strong>
+      <small>د کورنۍ اړیکې او ټولنیز پوهاوی</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">⚖️</span>
+      <strong>د ښځو حقونه</strong>
+      <small>د حقونو او حقوقي معلوماتو پوهاوی</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">🎙️</span>
+      <strong>د ښځو غږ</strong>
+      <small>د ښځو نظرونه، تجربې او خبرې</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">🌱</span>
+      <strong>ټولنیز پرمختګ</strong>
+      <small>مثبت بدلون او فرهنګي ارزښتونه</small>
+    </div>
+
+  </div>
+
+  <div class="radio-name">ارزښت راډیو | د ارزښتونو پالونکې</div>
+
 </div>
+
 
       </section>
 
@@ -638,19 +786,69 @@ alt="Abdul Khalis Safi">
 
       <section>
         <h2>بنیان‌گذاری رادیو ارزښت</h2>
-        <div class="radio-card">
-          <h3>رادیو ارزښت | Arzakht Radio</h3>
-          <p>
-            عبدالخالص صافی در سال ۲۰۱۸ رادیو ارزښت را بنیان‌گذاری
-            کرد و رهبری این رسانه را به عنوان رئیس بر عهده دارد.
-          </p>
-          <p>
-            رادیو ارزښت در بخش‌های آگاهی‌دهی عامه، صحت،
-            آموزش، آگاهی زنان و خانواده‌ها، ارزش‌های فرهنگی،
-            توسعه اجتماعی و معلومات عامه فعالیت می‌کند.
-          </p>
-          <div class="radio-name">رادیو ارزښت</div>
-        </div>
+        
+<div class="radio-card">
+
+  <h3>رادیو ارزښت | Arzakht Radio</h3>
+
+  <div class="radio-slogan">پرورش‌دهندهٔ ارزش‌ها</div>
+
+  <p>
+    عبدالخالص صافی در سال ۲۰۱۸ رادیو ارزښت را بنیان‌گذاری کرد
+    و رهبری این رسانه را به عنوان رئیس بر عهده دارد.
+  </p>
+
+  <p>
+    رادیو ارزښت در بخش‌های آگاهی‌دهی عامه، صحت، آموزش،
+    زنان و خانواده، ارزش‌های فرهنگی و توسعه اجتماعی فعالیت می‌کند.
+    این رسانه به آگاهی، آموزش، صحت و تقویت صدای زنان
+    توجه ویژه دارد.
+  </p>
+
+  <div class="radio-focus-grid">
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">📚</span>
+      <strong>آموزش و تعلیم</strong>
+      <small>گسترش دانش و فرصت‌های آموزشی</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">❤️</span>
+      <strong>صحت و آگاهی</strong>
+      <small>معلومات صحی و آگاهی عامه</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">👨‍👩‍👧</span>
+      <strong>زنان و خانواده</strong>
+      <small>روابط خانوادگی و آگاهی اجتماعی</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">⚖️</span>
+      <strong>حقوق زنان</strong>
+      <small>آگاهی از حقوق و معلومات قانونی</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">🎙️</span>
+      <strong>صدای زنان</strong>
+      <small>دیدگاه‌ها و تجربه‌های زنان</small>
+    </div>
+
+    <div class="radio-focus-item">
+      <span class="focus-icon">🌱</span>
+      <strong>توسعه اجتماعی</strong>
+      <small>تغییر مثبت و ارزش‌های فرهنگی</small>
+    </div>
+
+  </div>
+
+  <div class="radio-name">رادیو ارزښت | پرورش‌دهندهٔ ارزش‌ها</div>
+
+</div>
+
       </section>
 
       <section>
@@ -795,20 +993,66 @@ alt="Abdul Khalis Safi">
 
       <section>
         <h2>Founding of Arzakht Radio</h2>
-        <div class="radio-card">
-          <h3>Arzakht Radio | ارزښت راډیو</h3>
-          <p>
-            In 2018, Abdul Khalis Safi founded Arzakht Radio
-            and assumed leadership of the media organization
-            as its Director.
-          </p>
-          <p>
-            Arzakht Radio works in public awareness, health,
-            education, women's and family awareness, cultural values,
-            social development, and public information.
-          </p>
-          <div class="radio-name">Arzakht Radio</div>
-        </div>
+        
+<h3>Arzakht Radio | ارزښت راډیو</h3>
+
+<div class="radio-slogan">Guardian of Values</div>
+
+<p>
+  In 2018, Abdul Khalis Safi founded Arzakht Radio
+  and leads the media organization as its Director.
+</p>
+
+<p>
+  Arzakht Radio works in public awareness, health,
+  education, women and family awareness, cultural values,
+  and social development. It gives special attention to
+  women's education, health, awareness, and amplifying
+  their voices in society.
+</p>
+
+<div class="radio-focus-grid">
+
+  <div class="radio-focus-item">
+    <span class="focus-icon">📚</span>
+    <strong>Education</strong>
+    <small>Knowledge and learning opportunities</small>
+  </div>
+
+  <div class="radio-focus-item">
+    <span class="focus-icon">❤️</span>
+    <strong>Health & Awareness</strong>
+    <small>Health information and public awareness</small>
+  </div>
+
+  <div class="radio-focus-item">
+    <span class="focus-icon">👨‍👩‍👧</span>
+    <strong>Women & Family</strong>
+    <small>Family relationships and social awareness</small>
+  </div>
+
+  <div class="radio-focus-item">
+    <span class="focus-icon">⚖️</span>
+    <strong>Women's Rights</strong>
+    <small>Rights and legal awareness</small>
+  </div>
+
+  <div class="radio-focus-item">
+    <span class="focus-icon">🎙️</span>
+    <strong>Women's Voices</strong>
+    <small>Women's views, experiences and stories</small>
+  </div>
+
+  <div class="radio-focus-item">
+    <span class="focus-icon">🌱</span>
+    <strong>Social Development</strong>
+    <small>Positive change and cultural values</small>
+  </div>
+
+</div>
+
+<div class="radio-name">Arzakht Radio | Guardian of Values</div>
+
       </section>
 
       <section>
