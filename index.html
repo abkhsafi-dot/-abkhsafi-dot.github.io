@@ -130,15 +130,26 @@
       margin: 0 auto 20px;
     }
 
-    .hero .quote {
-      max-width: 680px;
-      margin: 22px auto 0;
-      padding: 14px 18px;
-      border-inline-start: 4px solid var(--orange);
-      background: rgba(255,255,255,.09);
-      border-radius: 5px;
-      font-size: 16px;
-    }
+   .portrait {
+  width: 110px;
+  height: 110px;
+  max-width: 28vw;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid white;
+  display: block;
+  margin: 0 auto 18px;
+}
+
+@media (max-width: 600px) {
+  .portrait {
+    width: 76px;
+    height: 76px;
+    max-width: 76px;
+    margin-bottom: 12px;
+  }
+} }
 
     main {
       max-width: 1000px;
