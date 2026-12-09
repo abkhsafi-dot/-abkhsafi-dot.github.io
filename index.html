@@ -7,121 +7,7 @@
   <meta name="description" content="Official website of Abdul Khalis Safi – Journalist, Writer, Social Activist and Founder of Arzakht Radio.">
   <meta name="theme-color" content="#0A6591">
   <title>Abdul Khalis Safi | Official Website</title>
-  
 
-.hero-content {
-  max-width: 1100px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: 330px minmax(0, 1fr);
-  grid-template-rows: auto auto auto;
-  gap: 12px 45px;
-  align-items: center;
-  direction: ltr;
-  text-align: left;
-}
-
-.hero-content .portrait {
-  grid-column: 1;
-  grid-row: 1 / 4;
-  width: 330px !important;
-  height: 410px !important;
-  max-width: 330px !important;
-  max-height: 410px !important;
-  object-fit: cover;
-  aspect-ratio: auto;
-  border-radius: 10px !important;
-  border: 4px solid white;
-  display: block;
-  margin: 0 !important;
-  box-shadow: 0 10px 28px rgba(0,0,0,.25);
-}
-
-.hero-content h1 {
-  grid-column: 2;
-  grid-row: 1;
-  margin: 0;
-}
-
-.hero-content .subtitle {
-  grid-column: 2;
-  grid-row: 2;
-  margin: 0;
-}
-
-.hero-content .quote {
-  grid-column: 2;
-  grid-row: 3;
-  margin-top: 15px;
-  padding: 14px 18px;
-  background: rgba(255,255,255,.10);
-  border-right: 4px solid #F58634;
-  border-radius: 8px;
-  line-height: 1.9;
-}
-
-#ps .hero-content > h1,
-#ps .hero-content > .subtitle,
-#ps .hero-content > .quote,
-#fa .hero-content > h1,
-#fa .hero-content > .subtitle,
-#fa .hero-content > .quote {
-  direction: rtl;
-  text-align: right;
-}
-
-#en .hero-content > h1,
-#en .hero-content > .subtitle,
-#en .hero-content > .quote {
-  direction: ltr;
-  text-align: left;
-}
-
-#en .hero-content > .quote {
-  border-right: none;
-  border-left: 4px solid #F58634;
-}
-
-/* Mobile layout */
-@media (max-width: 700px) {
-  .hero-content {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto auto auto auto;
-    gap: 12px;
-    justify-items: center;
-  }
-
-  .hero-content .portrait {
-    grid-column: 1;
-    grid-row: 1;
-    width: 135px !important;
-    height: 165px !important;
-    max-width: 135px !important;
-    max-height: 165px !important;
-    margin: auto !important;
-  }
-
-  .hero-content h1 {
-    grid-column: 1;
-    grid-row: 2;
-    text-align: center;
-  }
-
-  .hero-content .subtitle {
-    grid-column: 1;
-    grid-row: 3;
-    text-align: center;
-  }
-
-  .hero-content .quote {
-    grid-column: 1;
-    grid-row: 4;
-    text-align: center;
-    border: none;
-    border-top: 3px solid #F58634;
-  }
-
-  } 
   <style>
     :root {
       --blue: #0A6591;
@@ -214,117 +100,50 @@
       inset-inline-end: -70px;
     }
 
-    .hero {
-  background: linear-gradient(130deg, #073F60, #0A6591);
-  color: white;
-  padding: 48px 22px;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
+    .hero-content {
+      max-width: 850px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+    }
 
-.hero-content {
-  max-width: 1000px;
-  margin: auto;
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
-  grid-template-rows: auto auto auto;
-  gap: 12px 45px;
-  align-items: center;
-  direction: ltr;
-  text-align: left;
-}
+    .portrait {
+      width: 126px;
+      height: 126px;
+      border-radius: 50%;
+      border: 4px solid rgba(255,255,255,.85);
+      background: #ffffff;
+      color: var(--blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 800;
+      margin: 0 auto 22px;
+      box-shadow: 0 8px 25px rgba(0,0,0,.2);
+    }
 
-.hero-content .portrait {
-  grid-column: 1;
-  grid-row: 1 / 4;
-  width: 190px;
-  height: 190px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 5px solid white;
-  display: block;
-  margin: auto;
-  box-shadow: 0 8px 25px rgba(0,0,0,.25);
-}
+    .hero h1 {
+      font-size: clamp(29px, 5vw, 45px);
+      line-height: 1.4;
+      margin: 0 0 12px;
+    }
 
-.hero-content h1 {
-  grid-column: 2;
-  grid-row: 1;
-  margin: 0;
-  font-size: clamp(30px, 4vw, 44px);
-  text-align: left;
-}
+    .hero .subtitle {
+      color: #f1f6f9;
+      font-size: 17px;
+      margin: 0 auto 20px;
+    }
 
-.hero-content .subtitle {
-  grid-column: 2;
-  grid-row: 2;
-  margin: 0;
-  font-size: 17px;
-  text-align: left;
-}
-
-.hero-content .quote {
-  grid-column: 2;
-  grid-row: 3;
-  background: rgba(255,255,255,.10);
-  border-left: 4px solid #F58634;
-  border-radius: 8px;
-  padding: 14px 18px;
-  text-align: left;
-  line-height: 1.9;
-}
-
-html[dir="rtl"] .hero-content h1,
-html[dir="rtl"] .hero-content .subtitle,
-html[dir="rtl"] .hero-content .quote {
-  direction: rtl;
-  text-align: right;
-  border-left: none;
-  border-right: 4px solid #F58634;
-}
-
-@media (max-width: 700px) {
-  .hero-content {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto auto auto auto;
-    gap: 12px;
-    max-width: 520px;
-  }
-
-  .hero-content .portrait {
-    grid-column: 1;
-    grid-row: 1;
-    width: 120px;
-    height: 120px;
-  }
-
-  .hero-content h1 {
-    grid-column: 1;
-    grid-row: 2;
-    font-size: 29px;
-    text-align: center !important;
-  }
-
-  .hero-content .subtitle {
-    grid-column: 1;
-    grid-row: 3;
-    font-size: 15px;
-    text-align: center !important;
-  }
-
-  .hero-content .quote {
-    grid-column: 1;
-    grid-row: 4;
-    text-align: center !important;
-    border-right: none;
-    border-left: none;
-    border-top: 3px solid #F58634;
-  }
-}
-} }
+    .hero .quote {
+      max-width: 680px;
+      margin: 22px auto 0;
+      padding: 14px 18px;
+      border-inline-start: 4px solid var(--orange);
+      background: rgba(255,255,255,.09);
+      border-radius: 5px;
+      font-size: 16px;
+    }
 
     main {
       max-width: 1000px;
@@ -463,7 +282,7 @@ html[dir="rtl"] .hero-content .quote {
   <div id="ps" class="language-content">
     <div class="hero">
       <div class="hero-content">
-        <img class="portrait" src="studio_portrait_of_the_same_man_from_the_provided.png" alt="Abdul Khalis Safi">
+        <div class="portrait">AKS</div>
         <h1>عبدالخالص صافي</h1>
         <p class="subtitle">
           د ارزښت راډیو بنسټ‌اېښودونکی او رئیس |
@@ -616,7 +435,7 @@ html[dir="rtl"] .hero-content .quote {
   <div id="fa" class="language-content hidden">
     <div class="hero">
       <div class="hero-content">
-        <img class="portrait" src="studio_portrait_of_the_same_man_from_the_provided.png" alt="Abdul Khalis Safi">
+        <div class="portrait">AKS</div>
         <h1>عبدالخالص صافی</h1>
         <p class="subtitle">
           بنیان‌گذار و رئیس رادیو ارزښت |
@@ -772,7 +591,7 @@ html[dir="rtl"] .hero-content .quote {
   <div id="en" class="language-content hidden" dir="ltr">
     <div class="hero">
       <div class="hero-content">
-        <img class="portrait" src="studio_portrait_of_the_same_man_from_the_provided.png" alt="Abdul Khalis Safi">
+        <div class="portrait">AKS</div>
         <h1>Abdul Khalis Safi</h1>
         <p class="subtitle">
           Founder and Director of Arzakht Radio |
