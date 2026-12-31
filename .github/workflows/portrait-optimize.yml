@@ -1,0 +1,83 @@
+name: One-time portrait optimization
+
+on:
+  push:
+    branches:
+      - portrait-image-optimization
+    paths:
+      - .github/workflows/portrait-optimize.yml
+
+permissions:
+  contents: write
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Optimize portrait and update only its references
+        run: |
+          python -m pip install --disable-pip-version-check pillow
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+
+          source = Path("studio_portrait_of_the_same_man_from_the_provided.png")
+          output = Path("portrait-optimized.webp")
+          html_path = Path("index.html")
+          if not source.is_file() or not html_path.is_file():
+              raise SystemExit("Required source portrait or index.html is missing.")
+
+          with Image.open(source) as image:
+              image.load()
+              original_dimensions = image.size
+              if image.mode not in ("RGB", "RGBA"):
+                  image = image.convert("RGBA" if "A" in image.getbands() else "RGB")
+              image.save(output, format="WEBP", quality=84, method=6)
+
+          original_bytes = source.stat().st_size
+          optimized_bytes = output.stat().st_size
+          if optimized_bytes >= original_bytes:
+              output.unlink(missing_ok=True)
+              raise SystemExit(
+                  f"Optimization did not reduce size: {original_bytes} -> {optimized_bytes} bytes."
+              )
+
+          old_name = source.name
+          new_name = output.name
+          html = html_path.read_text(encoding="utf-8")
+          occurrences = html.count(old_name)
+          if occurrences != 5:
+              raise SystemExit(
+                  f"Expected 5 existing portrait references in index.html; found {occurrences}. No HTML changes made."
+              )
+
+          updated_html = html.replace(old_name, new_name)
+          if updated_html.count(new_name) != 5:
+              raise SystemExit("Portrait reference validation failed.")
+          html_path.write_text(updated_html, encoding="utf-8")
+
+          print(f"Original kept unchanged: {original_bytes:,} bytes")
+          print(f"Optimized WebP: {optimized_bytes:,} bytes")
+          print(f"Dimensions preserved: {original_dimensions[0]}x{original_dimensions[1]}")
+          print(f"Size reduction: {(1 - optimized_bytes / original_bytes) * 100:.1f}%")
+          print(f"Updated exactly {occurrences} portrait references (3 page images + 2 profile metadata URLs).")
+          PY
+
+      - name: Commit optimized image and reference-only HTML update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add portrait-optimized.webp index.html
+          git diff --cached --check
+          git commit -m "Optimize profile portrait for web"
+          git push
